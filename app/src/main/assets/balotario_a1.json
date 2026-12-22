@@ -1,0 +1,3602 @@
+[
+  {
+    "id": 1,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Está permitido en la vía:",
+    "options": [
+      "Recoger o dejar pasajeros o carga en cualquier lugar",
+      "Dejar animales sueltos o situarlos de forma tal que obstaculicen solo un poco el tránsito",
+      "Recoger o dejar pasajeros en lugares autorizados.",
+      "Ejercer el comercio ambulatorio o estacionario"
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En la vía pública solo está permitido recoger o dejar pasajeros en los paraderos o lugares autorizados por la autoridad competente, sin obstaculizar la circulación.",
+    "tip": "Solo embarca o desembarca en paraderos autorizados.",
+    "isTrap": false
+  },
+  {
+    "id": 2,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Respecto de los dispositivos de control o regulación del tránsito:",
+    "options": [
+      "Solo los peatones están obligados a su obediencia",
+      "Los conductores y los peatones están obligados a su obediencia, salvo instrucción de la Policía Nacional del Perú asignada al tránsito que indique lo contrario",
+      "Solo los conductores están obligados a su obediencia.",
+      "Los conductores están obligados a su obediencia, aun cuando la Policía Nacional del Perú asignada al tránsito pueda indicar lo contrario."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Tanto conductores como peatones deben obedecer las señales y semáforos, pero las indicaciones del efectivo de la Policía Nacional asignado al tránsito prevalecen sobre cualquier dispositivo.",
+    "tip": "Policía de tránsito manda sobre semáforos y señales.",
+    "isTrap": false
+  },
+  {
+    "id": 3,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-6",
+    "statement": "La señal vertical reglamentaria R-6 \"prohibido voltear a la izquierda\", significa que:",
+    "options": [
+      "Está prohibido voltear a la izquierda y, por lo tanto también está prohibido el giro en U.",
+      "Está prohibido voltear a la izquierda, sin embargo, está permitido el giro en U.",
+      "El único sentido de desplazamiento es continuar de frente.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Según el Manual de Dispositivos de Control del Tránsito, la señal reglamentaria R-6 prohíbe girar a la izquierda e incluye implícitamente la prohibición de girar en U.",
+    "tip": "R-6 prohíbe izquierda y también giro en U.",
+    "isTrap": false
+  },
+  {
+    "id": 4,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-3",
+    "statement": "La señal vertical reglamentaria R-3 significa que:",
+    "options": [
+      "Nos acercamos a una zona restringida al tránsito.",
+      "Está permitido adelantar vehículos.",
+      "El único sentido de desplazamiento es continuar de frente.",
+      "Ninguna de las alternativas es correcta"
+    ],
+    "correctIndex": 2,
+    "image": "q004.png",
+    "explanation": "La señal reglamentaria R-3 (flecha recta dentro de círculo rojo) obliga al conductor a circular únicamente de frente en la intersección.",
+    "tip": "R-3 = dirección obligatoria de frente.",
+    "isTrap": false
+  },
+  {
+    "id": 5,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "En las vías, las marcas en el pavimento que son del tipo central discontinua y de color amarillo significan que:",
+    "options": [
+      "Está permitido cruzar al otro carril para el adelantamiento vehicular, si es que es seguro hacerlo.",
+      "No está permitido cruzar al otro carril para el adelantamiento vehicular.",
+      "Se está reduciendo el ancho de la calzada de la vía por donde se circula.",
+      "Se está frente a un lugar de cruce peatonal."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La línea central amarilla separa sentidos opuestos; al ser discontinua (segmentada), permite cruzar al carril contrario para adelantar únicamente cuando sea seguro.",
+    "tip": "Amarilla = doble sentido; discontinua = sí puedes adelantar con seguridad.",
+    "isTrap": false
+  },
+  {
+    "id": 6,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "El color ámbar o amarillo del semáforo significa que:",
+    "options": [
+      "Los vehículos deben avanzar.",
+      "Los vehículos deben detenerse.",
+      "Los vehículos deben acelerar la marcha.",
+      "Los vehículos deben detenerse antes de ingresar a la intersección si su velocidad y ubicación lo permiten; de lo contrario, deberán cruzar y despejar la intersección."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "La luz ámbar advierte el cambio próximo a rojo: debes detenerte antes de la línea de parada salvo que estés tan cerca que frenar bruscamente sea peligroso.",
+    "tip": "Ámbar = prevención y frenar antes de la intersección, nunca acelerar.",
+    "isTrap": false
+  },
+  {
+    "id": 7,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "Los colores del semáforo tienen el siguiente significado: rojo: _____ ; ámbar o amarillo: _____; verde: ____.",
+    "options": [
+      "Detención - prevención - paso.",
+      "Detención - paso con prevención - circulación rápida.",
+      "Disminución de la velocidad - prevención - paso rápido.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "El Reglamento Nacional de Tránsito define los tres colores del semáforo exactamente como: rojo (detención), ámbar o amarillo (prevención) y verde (paso).",
+    "tip": "Rojo: detención | Ámbar: prevención | Verde: paso.",
+    "isTrap": false
+  },
+  {
+    "id": 8,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "¿Qué indica una flecha verde en un semáforo vehicular?",
+    "options": [
+      "Se puede continuar con precaución únicamente en la dirección de la flecha y desde el carril que esta flecha controla.",
+      "No está permitida la circulación en el sentido que indica la flecha.",
+      "Se debe respetar únicamente la luz circular.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Una flecha verde autoriza avanzar con precaución únicamente en el sentido que apunta la flecha y desde el carril asignado a ese giro.",
+    "tip": "Flecha verde = solo ese giro y desde su carril.",
+    "isTrap": false
+  },
+  {
+    "id": 9,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-53",
+    "statement": "La siguiente señal vertical reglamentaria R-53:",
+    "options": [
+      "Prohíbe estacionar.",
+      "Prohíbe al conductor detener el vehículo dentro del área de la intersección.",
+      "Prohíbe la carga y descarga.",
+      "Prohíbe la circulación de vehículos motorizados"
+    ],
+    "correctIndex": 1,
+    "image": "q009.png",
+    "explanation": "La señal R-53 ('No bloquear cruce') prohíbe ingresar o quedar detenido dentro del área de una intersección aun con luz verde si no hay espacio al otro lado.",
+    "tip": "R-53 = no quedarse atrapado bloqueando el cruce.",
+    "isTrap": false
+  },
+  {
+    "id": 10,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "Si llega a una intersección y visualiza el semáforo con una flecha roja hacia la izquierda y la luz circular verde prendidas al mismo tiempo, la acción correcta es:",
+    "options": [
+      "Avanzar en cualquier sentido, ya que la luz circular está en verde.",
+      "Avanzar, pero el giro a la izquierda está prohibido por la flecha roja.",
+      "Avanzar únicamente hacia la izquierda, pues continuar de frente está prohibido.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "La luz circular verde permite avanzar de frente o a la derecha, mientras que la flecha roja hacia la izquierda prohíbe expresamente girar en ese sentido.",
+    "tip": "Respeta cada luz según la maniobra: flecha roja bloquea ese giro.",
+    "isTrap": false
+  },
+  {
+    "id": 11,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "Si llega a una intersección donde el semáforo muestra una luz intermitente, qué afirmación es correcta:",
+    "options": [
+      "Si la luz intermitente es roja, ésta es equivalente a un \"CEDA EL PASO\"",
+      "Si la luz intermitente es ámbar, tiene preferencia, debiendo reducir la velocidad y continuar con precaución.",
+      "Si la luz intermitente es verde, ésta es equivalente a un “PARE”.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "El semáforo en ámbar intermitente indica precaución con preferencia de paso (bajar velocidad y cruzar con cuidado); en cambio, el rojo intermitente equivale a un PARE.",
+    "tip": "Ámbar intermitente = precaución con preferencia; Rojo intermitente = PARE.",
+    "isTrap": false
+  },
+  {
+    "id": 12,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "¿La luz intermitente roja es igual que una señal de PARE?",
+    "options": [
+      "Verdad.",
+      "Es verdad siempre y cuando también se encuentre un Policía de Tránsito indicando la señal de Pare.",
+      "Falso",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Sí: la luz roja intermitente tiene exactamente el mismo valor legal que una señal de PARE, obligando a detener el vehículo por completo antes de reiniciar la marcha.",
+    "tip": "Rojo intermitente = PARE total obligatorio.",
+    "isTrap": false
+  },
+  {
+    "id": 13,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Al aproximarse a una intersección con giro permitido a la izquierda, la conducta correcta es:",
+    "options": [
+      "Girar desde cualquier carril.",
+      "Colocarse en el carril derecho, luego girar con precaución.",
+      "Colocarse en el carril más despejado de tráfico, luego girar con precaución.",
+      "Hacer la señal de volteo a la izquierda con las luces direccionales, ubicar con antelación el vehículo en el carril de circulación de la izquierda y girar con precaución."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Para girar a la izquierda debes activar la direccional izquierda con anticipación (mínimo 20 m en ciudad) y ubicarte previamente en el carril extremo izquierdo.",
+    "tip": "Giro a la izquierda = direccional + carril izquierdo con antelación.",
+    "isTrap": false
+  },
+  {
+    "id": 14,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Al cambiar de carril en una vía de un solo sentido con múltiples carriles, ¿cuál es la conducta correcta?",
+    "options": [
+      "Se deben encender las luces direccionales primero, buscar una brecha y realizar el cambio de carril con precaución.",
+      "Se debe encontrar una brecha, luego cambiar de carril con precaución; no es necesario el uso de luces direccionales para cambios de carril.",
+      "Se debe advertir utilizando el claxon, identificar una brecha y realizar el cambio de carril con precaución.",
+      "Está prohibido el cambio de carril en vías de un solo sentido."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Todo cambio de carril exige primero señalizar con la luz direccional correspondiente, verificar por espejos y punto ciego una brecha segura y luego desplazarse.",
+    "tip": "Espejo → Direccional → Brecha segura → Maniobra.",
+    "isTrap": false
+  },
+  {
+    "id": 15,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Respecto a los cruces a nivel con vías férreas, señale la afirmación correcta:",
+    "options": [
+      "Los vehículos que transitan por la vía férrea tienen preferencia de paso sobre los que transitan por la vía que la cruza.",
+      "Los vehículos que transitan por la vía que cruza la línea férrea tienen preferencia de paso sobre los que transitan por la vía férrea.",
+      "El vehículo que llegue primero tiene preferencia.",
+      "Tiene preferencia el conductor que viene por la derecha del otro."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Los trenes o vehículos ferroviarios siempre gozan de prioridad absoluta en los cruces a nivel debido a su gran masa y distancia de frenado.",
+    "tip": "El tren siempre tiene preferencia absoluta.",
+    "isTrap": false
+  },
+  {
+    "id": 16,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Ante la señal de color rojo del semáforo y la indicación de continuar la marcha del efectivo de la Policía Nacional del Perú asignado al control del tránsito, corresponde:",
+    "options": [
+      "Detenerse hasta que cambie a luz verde.",
+      "Continuar la marcha.",
+      "Estar prevenido.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las órdenes del efectivo de la Policía de Tránsito prevalecen sobre las luces del semáforo y las señales viales (Art. 57 RNT). Si te ordena avanzar en rojo, debes avanzar con cuidado.",
+    "tip": "La orden del policía supera a la luz roja del semáforo.",
+    "isTrap": false
+  },
+  {
+    "id": 17,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Está prohibido estacionar un vehículo:",
+    "options": [
+      "En las curvas.",
+      "Dentro de una intersección.",
+      "Frente a la entrada de garajes y de recintos militares o policiales.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "El RNT prohíbe estacionar en curvas, intersecciones y frente a entradas de garajes o cuarteles/comisarías porque bloquea la visibilidad, el tránsito o salidas de emergencia.",
+    "tip": "Prohibido estacionar en curvas, cruces y cocheras.",
+    "isTrap": true
+  },
+  {
+    "id": 18,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-29",
+    "statement": "La siguiente señal vertical reglamentaria (R-29):",
+    "options": [
+      "Prohíbe el uso de la bocina en vías urbanas.",
+      "Prohíbe el uso de la bocina en carreteras.",
+      "Prohíbe el uso de la bocina.",
+      "Prohíbe hacer ruido."
+    ],
+    "correctIndex": 2,
+    "image": "q018.png",
+    "explanation": "La señal reglamentaria R-29 (corneta tachada en círculo rojo) prohíbe tocar la bocina o claxon en general en la zona señalizada (como hospitales o colegios).",
+    "tip": "R-29 = prohibido el uso de la bocina (sin importar si es ciudad o carretera).",
+    "isTrap": false
+  },
+  {
+    "id": 19,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Se le impondrá el pago de una multa y no podrá obtener la licencia de conducir por 3 años a la persona que:",
+    "options": [
+      "Conduzca un vehículo automotor sin tener licencia de conducir.",
+      "Conduzca un vehículo que no cuente con el equipamiento para brindar una máxima comodidad a sus ocupantes.",
+      "Conduzca un vehículo sin contar con el SOAT.",
+      "a y c son correctas"
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Conducir sin haber obtenido nunca licencia de conducir (infracción muy grave M03) conlleva multa de 50 % de la UIT e inhabilitación por 3 años para obtenerla.",
+    "tip": "Infracción M03 (sin brevete) = multa + 3 años inhabilitado.",
+    "isTrap": false
+  },
+  {
+    "id": 20,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "En el supuesto que se encuentre manejando y un vehículo que tiene la intención de sobrepasarlo o adelantarlo lo alcance, ¿qué debería hacer usted?",
+    "options": [
+      "Debe aumentar la velocidad para no dejar que el otro vehículo lo pase.",
+      "No debe aumentar la velocidad hasta que el vehículo lo sobrepase.",
+      "Debe disminuir drásticamente la velocidad de su vehículo.",
+      "Debe detener su vehículo."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Cuando otro conductor inicia la maniobra para adelantarte, estás obligado a mantener o moderar tu velocidad sin aumentarla para permitirle volver al carril con seguridad.",
+    "tip": "Si te adelantan, jamás aceleres.",
+    "isTrap": false
+  },
+  {
+    "id": 21,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "¿Cuál de las siguientes afirmaciones es correcta?",
+    "options": [
+      "El conductor debe respetar los límites máximos y mínimos de velocidad establecidos.",
+      "El conductor debe respetar únicamente los límites máximos de velocidad, pues no existen límites mínimos.",
+      "El conductor puede conducir a la velocidad que desee, siempre que lo haga de manera prudente.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "En el Perú rigen tanto límites máximos como límites mínimos de velocidad (la mitad del máximo de la vía) para evitar accidentes por exceso o por obstrucción.",
+    "tip": "Debes respetar velocidad máxima y también mínima.",
+    "isTrap": false
+  },
+  {
+    "id": 22,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "¿Qué luces debe utilizar un conductor que circula en las vías públicas urbanas por la noche?",
+    "options": [
+      "Bajas.",
+      "Altas.",
+      "Luces altas en las intersecciones y bajas en las avenidas.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "En vías urbanas iluminadas durante la noche es obligatorio usar luces bajas para no encandilar a otros conductores ni peatones.",
+    "tip": "Ciudad de noche = siempre luces bajas.",
+    "isTrap": false
+  },
+  {
+    "id": 23,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "En caso de accidentes, el SOAT cubre los daños que sufren:",
+    "options": [
+      "Solo los ocupantes del vehículo.",
+      "Los ocupantes y terceros no ocupantes del vehículo.",
+      "Solo terceros afectados.",
+      "Solo el conductor del vehículo."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "El SOAT brinda cobertura médica e indemnizatoria inmediata tanto a los ocupantes del vehículo asegurado como a cualquier peatón o tercero afectado, sin investigar culpabilidad.",
+    "tip": "SOAT cubre a ocupantes y también a terceros no ocupantes.",
+    "isTrap": false
+  },
+  {
+    "id": 24,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Cuál de los siguientes seguros es exigible para conducir un vehículo automotor?",
+    "options": [
+      "Cualquier tipo de seguro de accidentes personales que comercialicen las empresas de seguro.",
+      "Cualquier tipo de seguro vehicular, siempre que cubra a los ocupantes del vehículo y terceros afectados por un accidente de tránsito.",
+      "El Seguro Obligatorio de Accidentes de Tránsito - SOAT.",
+      "No es obligatorio contar con un seguro."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Para circular por vías públicas terrestres es obligatorio contar con el SOAT vigente (o AFOCAT en transporte regional autorizado), no bastando un seguro privado común.",
+    "tip": "El único seguro obligatorio universal para particulares es el SOAT.",
+    "isTrap": false
+  },
+  {
+    "id": 25,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Cuándo es obligatorio darle preferencia de paso a un vehículo de emergencia o vehículo oficial:",
+    "options": [
+      "Cuando emita señales visibles.",
+      "Cuando emita señales audibles.",
+      "Cuando emita señales audibles y visibles.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Los vehículos de emergencia (ambulancias, bomberos, policía) solo tienen prioridad legal cuando accionan simultáneamente sus señales audibles (sirena) y visibles (circulina).",
+    "tip": "Emergencia con prioridad = sirena + luces encendidas a la vez.",
+    "isTrap": false
+  },
+  {
+    "id": 26,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Si por el carril por donde está conduciendo se aproxima a un vehículo de transporte escolar que se encuentra detenido, recogiendo o dejando escolares ¿Qué debe hacer?",
+    "options": [
+      "Detener el vehículo y no continuar la marcha hasta que haya culminado el ascenso o descenso de los escolares.",
+      "Adelantar por el lado izquierdo, pero con precaución.",
+      "Tocar el claxon para alertar que está pasando.",
+      "Adelantar muy despacio."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Ante una movilidad escolar detenida subiendo o bajando niños, debes detenerte por completo y esperar a que termine la operación por la alta imprevisibilidad infantil.",
+    "tip": "Movilidad escolar dejando niños = detención total.",
+    "isTrap": false
+  },
+  {
+    "id": 27,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "¿Qué significa un triángulo rojo de seguridad colocado en la calzada?",
+    "options": [
+      "La presencia de un vehículo inmovilizado en la vía pública por alguna circunstancia.",
+      "Zona de obras por reparación en la calzada.",
+      "Que el vehículo que lo enfrenta debe detenerse.",
+      "a y c son correctas."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Los triángulos rojos reflectivos colocados en la calzada advierten con anticipación que más adelante hay un vehículo averiado o inmovilizado por emergencia.",
+    "tip": "Triángulo rojo = vehículo inmovilizado en la vía.",
+    "isTrap": false
+  },
+  {
+    "id": 28,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-22C",
+    "statement": "La siguiente señal vertical reglamentaria P-22C indica que:",
+    "options": [
+      "Está permitido adelantar.",
+      "Se aproxima un carril adicional.",
+      "Está permitido cambiar de carril.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q028.png",
+    "explanation": "La señal preventiva P-22C (fondo amarillo con flecha que incorpora un carril lateral) advierte la proximidad de un carril adicional en el mismo sentido.",
+    "tip": "P-22C = se añade un carril adicional.",
+    "isTrap": false
+  },
+  {
+    "id": 29,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Las luces intermitentes de emergencia del vehículo deben utilizarse obligatoriamente:",
+    "options": [
+      "Para girar en las intersecciones y para advertir los cambios de carril.",
+      "Para indicar la detención, parada o estacionamiento en zona peligrosa o la ejecución de maniobras riesgosas.",
+      "Durante toda la circulación del vehículo.",
+      "En cada intersección."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las luces intermitentes de emergencia (hazard) solo se usan al detenerse en zonas de riesgo, averías o maniobras peligrosas, nunca para girar ni circular de frente.",
+    "tip": "Luces de emergencia = solo avería, parada peligrosa o riesgo.",
+    "isTrap": false
+  },
+  {
+    "id": 30,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "En intersecciones que no tienen señales de Pare, Ceda el Paso o Semáforo, ¿las vías de doble sentido tienen prioridad de paso respecto a las vías de un solo sentido de igual clasificación?",
+    "options": [
+      "No.",
+      "Si.",
+      "Depende de la intersección.",
+      "No se encuentra regulado en el reglamento."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "En una intersección no señalizada entre dos vías de igual jerarquía, la vía de doble sentido tiene preferencia de paso sobre la vía de un solo sentido.",
+    "tip": "Sin señales y misma categoría: doble sentido gana a un solo sentido.",
+    "isTrap": false
+  },
+  {
+    "id": 31,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "R-1",
+    "statement": "Si usted se aproxima a una señal de PARE colocada verticalmente o pintada en la vía, la acción correcta es:",
+    "options": [
+      "Disminuir su velocidad y cederle el paso a los vehículos que circulan por la transversal.",
+      "Disminuir su velocidad y pasar con cuidado.",
+      "Sobre parar y pasar rápidamente.",
+      "Parar por completo, ceder el paso a los usuarios que tengan preferencia y luego continuar con precaución."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Frente a una señal de PARE (vertical u horizontal) es obligatorio detener las ruedas a cero km/h antes de la línea de parada, ceder el paso y recién avanzar.",
+    "tip": "PARE = detención total (0 km/h), aunque no venga nadie.",
+    "isTrap": false
+  },
+  {
+    "id": 32,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-1A / P-2A",
+    "statement": "¿Cuál es la diferencia entre las señales P-2A y P-1A?",
+    "options": [
+      "No hay diferencia, se usan indistintamente.",
+      "La señal P-2A se utiliza en situaciones de mayor riesgo.",
+      "La señal P-1A advierte la presencia de curva pronunciada a la derecha mientras que la P-2A advierte la presencia de curva suave a la derecha.",
+      "La señal P-2A advierte la presencia de curva pronunciada a la derecha mientras que la P-1A advierte la presencia de curva suave a la derecha."
+    ],
+    "correctIndex": 2,
+    "image": "q032.png",
+    "explanation": "En la familia de curvas preventivas, P-1A (flecha en ángulo recto) advierte curva pronunciada a la derecha, mientras que P-2A (flecha arqueada) advierte curva suave a la derecha.",
+    "tip": "P-1 = pronunciada (ángulo cerrado); P-2 = suave.",
+    "isTrap": false
+  },
+  {
+    "id": 33,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-30F",
+    "statement": "¿Qué indica la señal R-30F?",
+    "options": [
+      "Tener precaución con vehículos lentos.",
+      "Regula la velocidad máxima permitida en curvas.",
+      "Regula la velocidad máxima en zonas rurales.",
+      "No se encuentra regulada en el reglamento."
+    ],
+    "correctIndex": 1,
+    "image": "q033.png",
+    "explanation": "La señal R-30F muestra un límite de velocidad junto a una flecha curva, regulando la velocidad máxima permitida específicamente al tomar la curva.",
+    "tip": "R-30F = velocidad máxima en curva.",
+    "isTrap": false
+  },
+  {
+    "id": 34,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "¿Qué señal debe utilizar el conductor para disminuir la velocidad o detener el vehículo cuando está en marcha?",
+    "options": [
+      "Luces direccionales.",
+      "Solo el antebrazo izquierdo y mano extendidos hacia abajo fuera del vehículo.",
+      "Luces intermitentes y, en caso de fuerza mayor, utilizar el antebrazo izquierdo y mano extendidos hacia abajo fuera del vehículo, haciendo ángulo recto con el brazo.",
+      "Luces bajas."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Para advertir reducción de velocidad o detención se usan las luces de freno/intermitentes y, si fallan (fuerza mayor), el brazo izquierdo doblado hacia abajo fuera de la ventana.",
+    "tip": "Brazo izquierdo hacia abajo = frenar o detenerse.",
+    "isTrap": false
+  },
+  {
+    "id": 35,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Si dos vehículos se aproximan simultáneamente a una intersección no regulada (sin señalización) procedentes de vías diferentes, ¿quién tiene preferencia de paso?",
+    "options": [
+      "Cualquiera de los dos.",
+      "El que se aproxime por la derecha del otro.",
+      "El que se aproxime por la izquierda del otro.",
+      "El que haga sonar la bocina primero."
+    ],
+    "correctIndex": 1,
+    "image": "q035.png",
+    "explanation": "En una intersección sin señales ni semáforos entre vías de igual categoría, si dos vehículos llegan al mismo tiempo, tiene preferencia el que se aproxima por la derecha del otro.",
+    "tip": "Cruce sin señales y llegada simultánea: cede a tu derecha.",
+    "isTrap": false
+  },
+  {
+    "id": 36,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "En una intersección no regulada (sin señalización) tiene preferencia de paso:",
+    "options": [
+      "El vehículo que ingresó primero a la intersección.",
+      "El vehículo que haga sonar la bocina primero.",
+      "El vehículo que haga cambio de luces primero.",
+      "Cualquier vehículo"
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Si la llegada no es simultánea en una intersección sin señalizar, tiene prioridad de paso el vehículo que ya ingresó primero al área de la intersección.",
+    "tip": "Quien ya entró primero al cruce no regulado tiene paso.",
+    "isTrap": false
+  },
+  {
+    "id": 37,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "En una rotonda, tiene prioridad de paso el vehículo que:",
+    "options": [
+      "Quiere ingresar a la rotonda.",
+      "Circula por ella.",
+      "Acelera primero.",
+      "Hace sonar la bocina."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "En un óvalo o rotonda, siempre tiene preferencia de paso el vehículo que ya se encuentra circulando dentro de ella frente al que intenta ingresar.",
+    "tip": "Dentro del óvalo siempre tiene prioridad.",
+    "isTrap": false
+  },
+  {
+    "id": 38,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "El sobrepaso o adelantamiento de un vehículo en movimiento se efectúa, salvo excepciones, por la _________ retornando el vehículo después de la maniobra a su carril original.",
+    "options": [
+      "Derecha.",
+      "Izquierda.",
+      "Berma",
+      "Por la derecha o izquierda."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Por regla general, todo adelantamiento a otro vehículo en movimiento se realiza por el carril izquierdo y luego se retorna al carril original con direccional.",
+    "tip": "Se adelanta siempre por la izquierda.",
+    "isTrap": false
+  },
+  {
+    "id": 39,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Si un conductor está tomando medicamentos y por ello siente sueño ¿qué debe hacer?",
+    "options": [
+      "Manejar normalmente.",
+      "Manejar despacio.",
+      "Abstenerse de manejar.",
+      "Manejar con un copiloto."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Muchos medicamentos (como antihistamínicos o relajantes) provocan somnolencia y reducen los reflejos al igual que el alcohol; si sientes sueño, no debes conducir.",
+    "tip": "Con sueño por medicamentos = prohibido manejar.",
+    "isTrap": false
+  },
+  {
+    "id": 40,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Son documentos que deben portarse obligatoriamente, durante la conducción del vehículo, y exhibirse cuando la autoridad competente lo solicite:",
+    "options": [
+      "Documento de identidad, SOAT vigente (puede ser virtual) y tarjeta de identificación vehicular.",
+      "Certificado de Inspección Técnica Vehicular y contrato de compraventa del vehículo.",
+      "Contrato de compraventa del vehículo.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Al conducir debes portar y mostrar cuando la PNP lo pida: DNI, Licencia vigente, Tarjeta de Identificación Vehicular (TIV/TIVE) y SOAT vigente (físico o electrónico) y CITV si aplica.",
+    "tip": "Documentos básicos: DNI, Brevete, Tarjeta Vehicular y SOAT.",
+    "isTrap": false
+  },
+  {
+    "id": 41,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "En los tramos de una vía con pendiente pronunciada, que permite la circulación de un solo vehículo, se debe de tener en cuenta que el vehículo que asciende respecto al vehículo que desciende:",
+    "options": [
+      "No tiene preferencia de paso.",
+      "Tiene preferencia de paso.",
+      "Debe detenerse.",
+      "Debe retroceder."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "En cuestas estrechas donde solo cabe un vehículo, el que sube (asciende) tiene preferencia de paso porque arrancar en subida o retroceder hacia arriba/abajo es más riesgoso para él.",
+    "tip": "En pendiente estrecha, el que SUBE tiene preferencia.",
+    "isTrap": false
+  },
+  {
+    "id": 42,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Al cambiar de dirección, un conductor debe:",
+    "options": [
+      "Señalizar toda la maniobra hasta su culminación.",
+      "Cambiar de dirección y luego señalizar.",
+      "No existe ninguna obligación.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La luz direccional debe encenderse con anticipación y mantenerse activa durante toda la maniobra de giro o cambio de carril hasta haberla terminado por completo.",
+    "tip": "Señaliza antes y durante toda la maniobra.",
+    "isTrap": false
+  },
+  {
+    "id": 43,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "¿Se puede conducir un vehículo con el motor en punto neutro?",
+    "options": [
+      "Sí, pero solo si está bajando una pendiente.",
+      "No, está prohibido.",
+      "Sí, en caso de que el conductor no sea novato.",
+      "No se encuentra regulado en la norma."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Circular en neutro ('en coche' o punto muerto) está prohibido porque pierdes el freno de motor y el control de tracción del vehículo, especialmente en bajadas.",
+    "tip": "Jamás bajes ni conduzcas en neutro (infracción grave).",
+    "isTrap": false
+  },
+  {
+    "id": 44,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Para girar o cambiar de carril hacia la derecha, el conductor debe utilizar las luces direccionales y, en casos de fuerza mayor, la siguiente señal manual:",
+    "options": [
+      "Brazo, antebrazo izquierdo y mano extendidos hacia afuera del vehículo.",
+      "Antebrazo izquierdo y mano extendidos hacia arriba fuera del vehículo, formando un ángulo recto con el brazo.",
+      "Brazo, antebrazo derecho y mano extendidos hacia afuera del vehículo.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Si fallan las direccionales, las señales manuales con el brazo izquierdo son: hacia arriba en ángulo recto = giro a la derecha; extendido horizontal = izquierda; hacia abajo = frenar.",
+    "tip": "Brazo izquierdo doblado hacia ARRIBA = giro a la DERECHA.",
+    "isTrap": false
+  },
+  {
+    "id": 45,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Si la licencia de conducir no se encuentra vigente, los vehículos que autoriza a conducir dicha licencia:",
+    "options": [
+      "No podrán ser conducidos.",
+      "Podrán ser conducidos únicamente en zonas urbanas.",
+      "Podrán ser conducidos hasta por 90 días posteriores a la pérdida de vigencia de la licencia.",
+      "Podrán ser conducidos con normalidad hasta que renueve su licencia."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Una licencia vencida carece de validez legal desde el día siguiente a su vencimiento (no existe período de gracia de 90 días para seguir manejando).",
+    "tip": "Brevete vencido = prohibido conducir desde el día 1.",
+    "isTrap": false
+  },
+  {
+    "id": 46,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "De acuerdo con el sistema de control de licencias de conducir por puntos:",
+    "options": [
+      "Determinadas infracciones suman puntos.",
+      "Una infracción puede sumar o disminuir puntos, a elección del infractor.",
+      "Determinadas infracciones restan puntos.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "En el Perú el sistema por puntos parte de cero y cada infracción firme SUMA puntos en contra en el récord del conductor (leves 1-20, graves 20-50, muy graves 50-100).",
+    "tip": "En Perú las papeletas SUMAN puntos (empiezas en 0, tope 100).",
+    "isTrap": false
+  },
+  {
+    "id": 47,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Cuál es la consecuencia de acumular 100 puntos en la licencia de conducir en un período de 24 meses?",
+    "options": [
+      "Suspensión de licencia de conducir.",
+      "Anulación de la Placa Única Nacional de Rodaje.",
+      "Inhabilitación definitiva para obtener una licencia de conducir.",
+      "Internamiento vehicular."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Al acumular 100 puntos firmes en un lapso de 24 meses por primera vez, se aplica la suspensión de la licencia por 6 meses (1 año la segunda vez y cancelación definitiva la tercera).",
+    "tip": "100 puntos en 24 meses (1.ª vez) = suspensión de licencia.",
+    "isTrap": false
+  },
+  {
+    "id": 48,
+    "topic": "DEFINICIONES",
+    "topicLabel": "Definiciones de Vía",
+    "signalCode": "",
+    "statement": "Se entiende por carril a la:",
+    "options": [
+      "Parte de la vía destinada a la circulación de peatones.",
+      "Parte de la calzada destinada al tránsito de una fila de vehículos.",
+      "Vía rural destinada a la circulación de peatones y animales.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "El RNT define 'carril' como la franja longitudinal en que puede estar dividida la calzada, con ancho suficiente para la circulación de una fila de vehículos.",
+    "tip": "Carril = espacio de la calzada para una fila de vehículos.",
+    "isTrap": false
+  },
+  {
+    "id": 49,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Se entiende por línea de parada a:",
+    "options": [
+      "La línea transversal marcada en la calzada antes de la intersección, que indica al conductor el límite para detener el vehículo.",
+      "Las líneas que se encuentran en los lugares del estacionamiento.",
+      "El lugar utilizado para embarcar y desembarcar pasajeros.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La línea de parada es la marca blanca transversal pintada antes de un cruce o paso peatonal que señala el límite exacto antes del cual debe detenerse el vehículo.",
+    "tip": "Línea de parada = límite transversal donde debes frenar.",
+    "isTrap": false
+  },
+  {
+    "id": 50,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-17A",
+    "statement": "La siguiente señal vertical reglamentaria P-17A, indica:",
+    "options": [
+      "Reducción de la calzada al lado derecho.",
+      "Reducción de la calzada al lado izquierdo.",
+      "Reducción de la calzada en ambos lados.",
+      "Ensanchamiento de la calzada en ambos lados."
+    ],
+    "correctIndex": 2,
+    "image": "q050.png",
+    "explanation": "La señal preventiva P-17A muestra ambos bordes de la vía estrechándose simétricamente, advirtiendo una reducción del ancho de la calzada en ambos lados.",
+    "tip": "P-17A = angostamiento de calzada a ambos lados.",
+    "isTrap": false
+  },
+  {
+    "id": 51,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "En caso de encontrar marcación de doble línea amarilla compuesta por un trazo continuo y otro trazo discontinuo en una vía de doble sentido, ¿qué se debe hacer?",
+    "options": [
+      "Se puede adelantar en ambos sentidos.",
+      "No está permitido adelantar en ningún sentido.",
+      "Respetar la línea que está de su lado (si es continua, no adelantar; si es discontinua, está permitido adelantar).",
+      "Respetar la línea que está de su lado (si es discontinua, no adelantar; si es continua, está permitido adelantar)"
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En la doble línea central mixta (una continua y otra discontinua), cada conductor obedece la línea más cercana a su carril: discontinua permite adelantar; continua lo prohíbe.",
+    "tip": "Mira solo la línea pegada a tu carril.",
+    "isTrap": false
+  },
+  {
+    "id": 52,
+    "topic": "DEFINICIONES",
+    "topicLabel": "Definiciones de Vía",
+    "signalCode": "",
+    "statement": "Se define como zona rígida al:",
+    "options": [
+      "Área donde se prohíbe la circulación de vehículos.",
+      "Área donde se prohíbe la circulación de peatones.",
+      "Área de la vía en la que se prohíbe el estacionamiento de vehículos.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "La zona rígida (generalmente demarcada con sardinel pintado de amarillo) es el tramo de la vía donde está prohibido el estacionamiento de vehículos las 24 horas.",
+    "tip": "Zona rígida = prohibido estacionar (sí se puede circular).",
+    "isTrap": false
+  },
+  {
+    "id": 53,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "La posición de frente o de espaldas ejecutada por el efectivo de la Policía Nacional del Perú asignado al control de tránsito significa:",
+    "options": [
+      "Obligación de detenerse de quien así lo enfrente.",
+      "Continuar la marcha por el carril izquierdo de la calzada.",
+      "Continuar la marcha.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Cuando el efectivo policial de tránsito está de frente o de espaldas hacia tu carril equivale a luz roja (obligación de detenerse); si está de perfil equivale a luz verde.",
+    "tip": "Policía de frente o espaldas = PARE; de perfil = pase.",
+    "isTrap": false
+  },
+  {
+    "id": 54,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Siempre que no exista una señal de límite de velocidad, en zonas urbanas el límite máximo de velocidad en calles y jirones es de:",
+    "options": [
+      "30km/h.",
+      "40km/h.",
+      "60km/h.",
+      "80km/h."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Nota oficial del balotario MTC A-I: la respuesta registrada en el balotario vigente es 40 km/h para calles y jirones cuando no exista señalización específica.",
+    "tip": "En el balotario oficial A-I: calles y jirones = 40 km/h.",
+    "isTrap": true
+  },
+  {
+    "id": 55,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Siempre que no exista una señal de límite de velocidad, en zonas urbanas el límite máximo de velocidad en avenidas es de:",
+    "options": [
+      "30km/h.",
+      "40km/h.",
+      "60km/h.",
+      "80km/h."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Nota oficial del balotario MTC A-I: la respuesta registrada en el balotario vigente para avenidas sin señalización específica es 60 km/h.",
+    "tip": "En el balotario oficial A-I: avenidas = 60 km/h.",
+    "isTrap": true
+  },
+  {
+    "id": 56,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Siempre que no exista una señal de límite de velocidad, en zonas urbanas el límite máximo de velocidad en vías expresas es de:",
+    "options": [
+      "60km/h.",
+      "70km/h.",
+      "80km/h.",
+      "100km/h."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En vías expresas urbanas sin señal específica, el límite máximo general del balotario oficial es de 80 km/h.",
+    "tip": "Vías expresas urbanas = 80 km/h.",
+    "isTrap": true
+  },
+  {
+    "id": 57,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Siempre que no exista una señal de límite de velocidad en zonas urbanas, el límite máximo de velocidad en zona escolar es de:",
+    "options": [
+      "20km/h.",
+      "30km/h.",
+      "35km/h.",
+      "50km/h."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "En zonas escolares y frente a hospitales, el límite máximo de velocidad establecido en el Reglamento y en el balotario oficial es de 30 km/h.",
+    "tip": "Zona escolar u hospital = máximo 30 km/h.",
+    "isTrap": true
+  },
+  {
+    "id": 58,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Siempre que no exista una señal de límite de velocidad en carreteras, el límite máximo de velocidad para automóviles, camionetas y motocicletas es de:",
+    "options": [
+      "80km/h.",
+      "90km/h.",
+      "100km/h.",
+      "110km/h."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En carreteras sin señalización específica, el límite máximo para automóviles, camionetas y motocicletas es de 100 km/h (90 km/h para buses y 80 km/h para carga).",
+    "tip": "Carretera para autos y camionetas = 100 km/h.",
+    "isTrap": true
+  },
+  {
+    "id": 59,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Siempre que no exista una señal de límite de velocidad mínima, el límite mínimo de velocidad en zona urbana y en carreteras es de:",
+    "options": [
+      "30km/h.",
+      "La mitad de la velocidad máxima establecida para cada tipo de vía.",
+      "20 km/h.",
+      "15 km/h."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "El límite mínimo de velocidad tanto en ciudad como en carretera, salvo señal distinta, es exactamente la mitad de la velocidad máxima fijada para esa vía.",
+    "tip": "Velocidad mínima = mitad de la máxima de esa vía.",
+    "isTrap": false
+  },
+  {
+    "id": 60,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Cuál es la sanción por conducir con presencia de alcohol en la sangre en proporción mayor a lo previsto en el Código Penal, o bajo los efectos de estupefacientes, narcóticos y/o alucinógenos comprobados con el examen respectivo, o por negarse al mismo y que haya participado en un accidente de tránsito?",
+    "options": [
+      "Multa.",
+      "Cancelación de licencia de conducir.",
+      "Suspensión de la licencia de conducir.",
+      "Multa, cancelación de la licencia de conducir e inhabilitación definitiva para obtener una licencia de conducir."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Conducir ebrio o drogado (o negarse al dosaje) y además participar en un accidente de tránsito (infracción M01) acarrea multa (100 % UIT), cancelación del brevete e inhabilitación definitiva.",
+    "tip": "Ebriedad CON accidente (M01) = multa + cancelación e inhabilitación definitiva.",
+    "isTrap": false
+  },
+  {
+    "id": 61,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Cuál es la sanción si en un operativo de alcoholemia usted es intervenido y se comprueba que ha consumido alcohol por encima del límite legal, o está conduciendo bajo los efectos de estupefacientes, narcóticos y/o alucinógenos comprobada con el examen respectivo?",
+    "options": [
+      "Una multa",
+      "La suspensión de la licencia de conducir.",
+      "Multa y suspensión de la licencia de conducir por 3 años.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Conducir superando el límite legal de alcohol (0.5 g/L para particulares) sin causar accidente (infracción M02) se sanciona con multa (50 % UIT) y suspensión de la licencia por 3 años.",
+    "tip": "Ebriedad SIN accidente (M02) = multa + suspensión por 3 años.",
+    "isTrap": true
+  },
+  {
+    "id": 62,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "La frecuencia de la inspección técnica de un vehículo particular es:",
+    "options": [
+      "Cada medio año.",
+      "Cada año.",
+      "Cada dos años.",
+      "Cada tres años."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Una vez que un vehículo particular M1 cumple la antigüedad exigida, su Inspección Técnica Vehicular (CITV) debe renovarse con frecuencia anual (cada año).",
+    "tip": "Vehículo particular pasa revisión técnica cada 1 año.",
+    "isTrap": false
+  },
+  {
+    "id": 63,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿A partir de qué año de antigüedad debe realizarse la inspección técnica de un vehículo particular para transporte de personas de hasta 9 asientos incluido el conductor de la categoría M1?",
+    "options": [
+      "A partir del segundo año contado desde el año siguiente de su fabricación.",
+      "A partir del cuarto año contado desde el año siguiente de su fabricación.",
+      "A partir del quinto año contado desde el año siguiente de su fabricación.",
+      "No está sujeto a inspección técnica."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Los automóviles particulares de categoría M1 (hasta 9 asientos) pasan su primera inspección técnica vehicular a partir del cuarto año contado desde el año siguiente al de fabricación.",
+    "tip": "Auto particular M1: primera revisión al 4.° año; luego anual.",
+    "isTrap": false
+  },
+  {
+    "id": 64,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Cuál es el plazo de vigencia del SOAT?",
+    "options": [
+      "1 año.",
+      "6 meses.",
+      "4 años.",
+      "2 años."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "El Seguro Obligatorio de Accidentes de Tránsito (SOAT) tiene una vigencia estándar de 1 año (12 meses) a nivel nacional.",
+    "tip": "Vigencia del SOAT = 1 año.",
+    "isTrap": false
+  },
+  {
+    "id": 65,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Si ocurre un accidente de tránsito, ¿qué obligación tiene el conductor, el propietario del vehículo o el prestador del servicio de transporte?",
+    "options": [
+      "Dar aviso a los bomberos.",
+      "Dar aviso solo a la compañía de seguros.",
+      "Dar aviso a la compañía de seguros y dejar constancia en la delegación de la Policía Nacional del Perú más cercana.",
+      "Dar aviso únicamente a la Policía Nacional del Perú."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Ante todo accidente de tránsito es obligatorio comunicar el siniestro de inmediato a la aseguradora del SOAT y dejar constancia en la comisaría PNP más cercana.",
+    "tip": "Accidente = avisar al seguro (SOAT) + comisaría PNP más cercana.",
+    "isTrap": false
+  },
+  {
+    "id": 66,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Si una licencia de conducir consiga alguna restricción, es correcto afirmar que:",
+    "options": [
+      "Dicha restricción es meramente informativa.",
+      "Es una obligación cumplir con la restricción.",
+      "Incumplir la restricción no genera un riesgo para la seguridad vial.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las restricciones impresas en el brevete (como uso obligatorio de lentes correctores o vehículo automático) son de cumplimiento obligatorio; incumplirlas es infracción muy grave.",
+    "tip": "Restricciones del brevete (ej. lentes) son obligatorias.",
+    "isTrap": false
+  },
+  {
+    "id": 67,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-33A",
+    "statement": "La señal preventiva P-33A, significa:",
+    "options": [
+      "Señal de curva sinuosa.",
+      "Señal de proximidad a un badén.",
+      "Señal de proximidad de un reductor de velocidad tipo resalto.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q067.png",
+    "explanation": "La señal preventiva P-33A (rombo amarillo con giba convexa) advierte la proximidad de un reductor de velocidad tipo resalto ('rompemuelles').",
+    "tip": "P-33A = resalto o rompemuelles; P-34 = badén (hundimiento).",
+    "isTrap": false
+  },
+  {
+    "id": 68,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Si su vehículo deja de funcionar o comienza a tener problemas y usted trata de moverlo al costado de la autopista, debe:",
+    "options": [
+      "Activar las luces intermitentes de emergencia.",
+      "Parar en su posición actual.",
+      "Salir del vehículo rápidamente.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Si tu vehículo sufre una falla mecánica en marcha, lo primero es encender las luces intermitentes de emergencia para alertar a los demás mientras te orillas a la berma.",
+    "tip": "Avería en marcha = activa intermitentes de emergencia al instante.",
+    "isTrap": false
+  },
+  {
+    "id": 69,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "¿Está permitido usar la bocina de su vehículo para advertir al conductor del vehículo que circula delante, que será adelantado?",
+    "options": [
+      "Sí, siempre y cuando el sonido no sea estridente.",
+      "Si, salvo prohibición expresa mediante la correspondiente señal.",
+      "No, está prohibido.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Está prohibido usar el claxon para avisar que vas a adelantar; para ello se utilizan las luces direccionales o un breve destello de luces (cambio de luces).",
+    "tip": "No se usa bocina para adelantar; usa luces.",
+    "isTrap": false
+  },
+  {
+    "id": 70,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Si observa que se aproxima una ambulancia sin las luces especiales encendidas y sin sirena, es correcto afirmar que:",
+    "options": [
+      "No estamos obligados a darle preferencia de paso.",
+      "Estamos obligados a darle prioridad de paso por ser una ambulancia.",
+      "Está informando que está en servicio de urgencia.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Una ambulancia que circula sin sirena y sin luces de emergencia encendidas no se encuentra en servicio de urgencia, por lo que circula como cualquier otro vehículo.",
+    "tip": "Sin sirena ni circulina = no tiene prioridad especial.",
+    "isTrap": false
+  },
+  {
+    "id": 71,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "Si se encuentra en una intersección y se enciende la luz verde del semáforo y observa que en la calle transversal hay vehículos o personas despejando la intersección, ¿qué debe hacer?",
+    "options": [
+      "No iniciar la marcha hasta que el vehículo o las personas terminen de cruzar.",
+      "Tocar el claxon para que se apuren en pasar.",
+      "Bajar del vehículo y reclamar la falta al infractor.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Aunque tu semáforo cambie a verde, debes esperar a que los peatones o vehículos que quedaron rezagados del ciclo anterior terminen de despejar la intersección.",
+    "tip": "Verde no da derecho a atropellar ni bloquear a quien aún despeja el cruce.",
+    "isTrap": false
+  },
+  {
+    "id": 72,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "En señalética vial, el color __________ en el pavimento es utilizado para carriles de tráfico en sentido opuesto y el color __________ en el pavimento es utilizado como separador de carriles de tráfico en el mismo sentido.",
+    "options": [
+      "Amarillo - blanco.",
+      "Blanco - Amarillo.",
+      "Azul - rojo.",
+      "Rojo - Amarillo."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Regla clave de demarcación horizontal: las líneas amarillas separan flujos en sentidos opuestos, mientras que las líneas blancas separan carriles que van en el mismo sentido.",
+    "tip": "Amarillo = sentidos opuestos | Blanco = mismo sentido.",
+    "isTrap": false
+  },
+  {
+    "id": 73,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Si una fila de escolares cruza la calzada fuera del crucero peatonal, ¿qué acción se debe tomar?",
+    "options": [
+      "Advertir con el claxon.",
+      "Advertir a viva voz.",
+      "Parar y ceder el paso.",
+      "Continuar la marcha lentamente."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Los escolares merecen máxima protección como usuarios vulnerables: aunque crucen fuera del paso peatonal, el conductor debe detenerse y cederles el paso.",
+    "tip": "Ante escolares cruzando, siempre para y cede el paso.",
+    "isTrap": false
+  },
+  {
+    "id": 74,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "Si se aproxima a una zona escolar, ¿qué acción debe realizar?",
+    "options": [
+      "No tiene ninguna obligación si no hay señalización.",
+      "Disminuir la velocidad a 40 Km/h.",
+      "Disminuir la velocidad a 30 Km/h.",
+      "Disminuir la velocidad a 35 km/h."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Al aproximarse a una zona escolar en horario de clases o actividad, es obligatorio reducir la velocidad a un máximo de 30 km/h.",
+    "tip": "Zona escolar = bajar a 30 km/h.",
+    "isTrap": true
+  },
+  {
+    "id": 75,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "",
+    "statement": "Tienen el objetivo de notificar a los usuarios las limitaciones, prohibiciones o restricciones en el uso de la vía.",
+    "options": [
+      "Señales reguladoras o de reglamentación.",
+      "Señales preventivas.",
+      "Señales informativas.",
+      "Señales horizontales."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Las señales reguladoras o de reglamentación (código R-, generalmente circulares con borde rojo) notifican obligaciones, limitaciones y prohibiciones cuyo incumplimiento es infracción.",
+    "tip": "Reguladoras (R-) = prohíben, limitan u obligan.",
+    "isTrap": false
+  },
+  {
+    "id": 76,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "",
+    "statement": "Tienen el propósito de advertir a los usuarios sobre la existencia y naturaleza de un peligro en la vía.",
+    "options": [
+      "Señales reguladoras o de reglamentación.",
+      "Señales preventivas.",
+      "Señales informativas.",
+      "Señales horizontales."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las señales preventivas (código P-, forma de rombo con fondo amarillo y símbolo negro) advierten con anticipación la existencia y naturaleza de un peligro en la vía.",
+    "tip": "Preventivas (P-) = rombo amarillo que advierte peligro.",
+    "isTrap": false
+  },
+  {
+    "id": 77,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Es una infracción de tránsito:",
+    "options": [
+      "No detenerse totalmente en una señal de PARE.",
+      "Arrojar, depositar o abandonar objetos o sustancias en la vía pública que dificulten la circulación.",
+      "Utilizar la bocina para llamar la atención en forma innecesaria.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Pasarse un PARE sin detenerse totalmente, arrojar objetos a la vía y tocar el claxon innecesariamente son todas infracciones sancionadas en el Reglamento Nacional de Tránsito.",
+    "tip": "Las tres conductas son infracciones de tránsito.",
+    "isTrap": true
+  },
+  {
+    "id": 78,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "R-2",
+    "statement": "¿Qué debería hacer el conductor al acercarse a una señal de “CEDA EL PASO” en una intersección?",
+    "options": [
+      "Ceder el paso a los vehículos de emergencia.",
+      "Mantener la velocidad y avanzar con cuidado.",
+      "Disminuir la velocidad, parar si es necesario y ceder el paso a los peatones o vehículos que circulan por la vía transversal.",
+      "Parar totalmente y luego avanzar con cuidado."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Ante una señal de CEDA EL PASO (R-2, triángulo invertido), debes reducir la velocidad, detenerte si vienen peatones o vehículos por la vía prioritaria y cederles el paso.",
+    "tip": "CEDA EL PASO = baja velocidad y para solo si viene alguien.",
+    "isTrap": false
+  },
+  {
+    "id": 79,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "No se debe conducir un vehículo:",
+    "options": [
+      "Si no se cuenta con el SOAT.",
+      "En retroceso, salvo las excepciones que establece la norma.",
+      "Si no se tiene la licencia para el tipo de vehículo que se quiere conducir.",
+      "Todas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Está prohibido conducir sin SOAT, circular en retroceso salvo para estacionar o casos indispensables, y manejar un vehículo con una categoría de licencia que no le corresponde.",
+    "tip": "Sin SOAT, en reversa injustificada o sin categoría = todo prohibido.",
+    "isTrap": true
+  },
+  {
+    "id": 80,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "¿Qué debe hacer si se aproxima a una intersección sin semáforo y sin presencia de la Policía de Tránsito, y observa que un peatón está cruzando por el paso peatonal?",
+    "options": [
+      "Disminuir la velocidad y pasar con cuidado.",
+      "Detener el vehículo y ceder el paso al peatón.",
+      "Continuar porque usted tiene la prioridad.",
+      "Incrementar la velocidad para adelantar el cruce el peatón."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "En todo paso peatonal (cebra) de una intersección no semaforizada, el peatón goza de prioridad absoluta y el conductor debe detener el vehículo para dejarlo cruzar.",
+    "tip": "Peatón en crucero peatonal = detenerse y ceder el paso.",
+    "isTrap": false
+  },
+  {
+    "id": 81,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Sobre el uso del cinturón de seguridad en los vehículos que se encuentran en circulación, es correcto afirmar que:",
+    "options": [
+      "El uso del cinturón de seguridad es obligatorio para las personas que ocupen los asientos delanteros.",
+      "En los asientos posteriores el uso del cinturón de seguridad es obligatorio en todos los vehículos cuando los tengan incorporados de fábrica y en los casos en que, de acuerdo a las normas se encuentren obligados a tenerlos.",
+      "El uso del cinturón de seguridad no solo es obligatorio para el conductor.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "El cinturón de seguridad es obligatorio para conductor y copiloto, y también para todos los ocupantes de los asientos traseros cuando el vehículo los trae de fábrica o por norma.",
+    "tip": "Cinturón obligatorio adelante y también atrás.",
+    "isTrap": true
+  },
+  {
+    "id": 82,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Si en una vía de dos carriles con tránsito en un mismo sentido usted se desplaza lentamente en su vehículo, debe circular por el carril de la _________ y los vehículos que circulen a mayor velocidad deben hacerlo por el carril de la ___________",
+    "options": [
+      "Izquierda / Derecha.",
+      "Derecha / Derecha.",
+      "Derecha / Izquierda.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En vías multicarril del mismo sentido, el tránsito lento debe mantenerse siempre en el carril derecho, dejando el carril izquierdo para circular a mayor velocidad o adelantar.",
+    "tip": "Lento a la derecha; rápido o adelantamiento a la izquierda.",
+    "isTrap": false
+  },
+  {
+    "id": 83,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Sobre el uso de la bocina del vehículo, es correcto afirmar que:",
+    "options": [
+      "El conductor debe tratar de no utilizar la bocina para llamar la atención en forma innecesaria.",
+      "El uso de la bocina para llamar la atención en forma innecesaria no es una infracción al tránsito.",
+      "El conductor únicamente debe utilizar la bocina para evitar situaciones peligrosas.",
+      "a y b son correctas."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Según el Art. 98 del RNT, el claxon o bocina solo puede emplearse de forma excepcional para evitar una situación peligrosa o accidente inminente.",
+    "tip": "Bocina = únicamente para evitar un peligro inminente.",
+    "isTrap": false
+  },
+  {
+    "id": 84,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Una línea blanca continua en el sentido longitudinal de una vía, que se coloca en el pavimento, le indica al conductor:",
+    "options": [
+      "Que se puede adelantar, debido a que la línea no es amarilla continua.",
+      "Que está prohibido cruzar la línea y no hay excepciones.",
+      "Que está prohibido pasar al otro lado de la línea con algunas excepciones.",
+      "Que es zona de peatones."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Una línea blanca continua longitudinal prohíbe cambiar de carril o cruzarla, admitiendo solo excepciones justificadas (como esquivar un obstáculo inmovilizado o emergencia).",
+    "tip": "Blanca continua = prohibido cambiar de carril salvo excepción de emergencia.",
+    "isTrap": false
+  },
+  {
+    "id": 85,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "¿Cuál es el número máximo de personas que puede transportar un vehículo particular?",
+    "options": [
+      "Es igual al número de asientos señalados en la tarjeta de identificación vehicular, con la excepción de niños en brazos en los asientos posteriores.",
+      "No existe prohibición sobre un número máximo de personas que se puede transportar.",
+      "La restricción sobre un número máximo de personas que se puede transportar se aplica para los asientos delanteros, para los asientos posteriores no hay restricción.",
+      "Se puede transportar a todas las personas que entren en el vehículo, sin restricción, siempre y cuando no obstaculicen la visibilidad del conductor y todos sean de la misma familia."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Un vehículo particular solo puede llevar tantas personas como asientos figuren en su Tarjeta de Identificación Vehicular, con la única excepción legal del texto del RNT sobre niños en brazos atrás.",
+    "tip": "Máximo de pasajeros = asientos en la tarjeta vehicular.",
+    "isTrap": false
+  },
+  {
+    "id": 86,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "La acción correcta al abastecer de combustible su vehículo, es:",
+    "options": [
+      "Asegurarse de que todos los pasajeros permanezcan a bordo del vehículo.",
+      "Abstenerse de fumar tanto el conductor como sus acompañantes.",
+      "Mantener encendido el motor del vehículo.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Al cargar combustible en un grifo es obligatorio apagar el motor, luces y celulares, y abstenerse estrictamente de fumar tanto el conductor como los acompañantes.",
+    "tip": "En el grifo: motor apagado y prohibido fumar.",
+    "isTrap": false
+  },
+  {
+    "id": 87,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Mientras usted está conduciendo su vehículo automotor, ¿puede llevar sujeto a su auto al conductor de una bicicleta mientras éste la conduce?",
+    "options": [
+      "Sí, siempre y cuando el conductor de la bicicleta se sujete a la parte posterior del auto, pero nunca a la parte lateral de éste.",
+      "Sí, siempre y cuando se prevean todas las medidas de seguridad respectivas.",
+      "Sí, siempre y cuando esta acción sea realizada a una velocidad no mayor a",
+      "No, es una acción prohibida y quien la cometa puede ser sancionado con una multa."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Está terminantemente prohibido remolcar o llevar sujetos del vehículo a ciclistas, patinadores o motociclistas por el altísimo riesgo mortal de caída y aplastamiento.",
+    "tip": "Jamás lleves a un ciclista sujetado de tu auto.",
+    "isTrap": false
+  },
+  {
+    "id": 88,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Si usted desea realizar una competencia de carreras entre su vehículo y otro vehículo motorizado; para ello puede utilizar:",
+    "options": [
+      "Las vías aledañas del parque del distrito en el cual reside, en el horario de 11:00 pm. a 5:00 am.",
+      "Un circuito de carrera, autódromo o pista de aceleración autorizado por la autoridad competente.",
+      "Las vías aledañas del parque del distrito en el cual reside, siempre y cuando tenga el permiso municipal correspondiente.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las carreras de velocidad en la vía pública ('piques') son una infracción muy grave; solo pueden realizarse en autódromos o circuitos cerrados autorizados oficialmente.",
+    "tip": "Carreras solo en autódromos autorizados, nunca en calles.",
+    "isTrap": false
+  },
+  {
+    "id": 89,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Señale cuáles de las siguientes conductas constituye una infracción al tránsito:",
+    "options": [
+      "Tener la puerta, capot o maletera del vehículo abierta, cuando el vehículo está en marcha.",
+      "Conducir un vehículo lentamente por el carril de la izquierda causando congestión.",
+      "Conducir un vehículo con el motor en punto neutro o apagado.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Circular con puertas/capot/maletera abiertos, entorpecer el carril izquierdo a baja velocidad o manejar con el motor apagado o en neutro constituyen infracciones al RNT.",
+    "tip": "Puertas abiertas, lento a la izquierda o en neutro = todas infracciones.",
+    "isTrap": true
+  },
+  {
+    "id": 90,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "La marcas en el pavimento constituyen un elemento indispensable para la operación vehicular, pues su función es:",
+    "options": [
+      "Reemplazar a la señalización vertical cuando ésta no se encuentra en la vía, por tal motivo son colocadas donde no existe señales verticales.",
+      "Guiar a los usuarios únicamente en las vías que presentan peligros.",
+      "Reglamentar la circulación, así como advertir y guiar a los usuarios de la vía.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "La señalización horizontal (marcas en el pavimento) cumple tres funciones esenciales: reglamentar la circulación, advertir peligros y guiar a los usuarios en la vía.",
+    "tip": "Marcas en el pavimento: reglamentan, advierten y guían.",
+    "isTrap": false
+  },
+  {
+    "id": 91,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Las marcas en el pavimento de color __________ complementan las señales informativas, como por ejemplo las zonas de estacionamiento para personas con movilidad reducida.",
+    "options": [
+      "Blanco.",
+      "Azul.",
+      "Rojo.",
+      "Gris."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las demarcaciones de color azul en el pavimento complementan señales informativas especiales, como los espacios reservados para personas con movilidad reducida.",
+    "tip": "Pavimento azul = zonas reservadas/informativas (ej. discapacidad).",
+    "isTrap": false
+  },
+  {
+    "id": 92,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "La línea central de color amarillo en el pavimento es continua cuando:",
+    "options": [
+      "No está permitido cruzar al otro carril.",
+      "Está permitido cruzar al otro carril para el adelantamiento.",
+      "Se trata de una vía de doble sentido de circulación, que permite cruzar al otro carril.",
+      "Separa corrientes de tráfico en el mismo sentido."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Una línea central amarilla continua indica separación de sentidos opuestos con prohibición absoluta de cruzar al carril contrario para adelantar o girar.",
+    "tip": "Amarilla continua = prohibido cruzar al carril opuesto.",
+    "isTrap": false
+  },
+  {
+    "id": 93,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Si un conductor que circula por el carril derecho de una vía se encuentra con las flechas inclinadas que se muestran en la figura, su conducta correcta es:",
+    "options": [
+      "Continuar la circulación por el carril en que se encuentra.",
+      "Adelantar al vehículo que se encuentra delante de él y que circula por el carril izquierdo.",
+      "No adelantar al vehículo que tiene adelante y que circula por el carril izquierdo y continuar por su carril.",
+      "Cambiarse al carril izquierdo con precaución."
+    ],
+    "correctIndex": 3,
+    "image": "q093.png",
+    "explanation": "Las flechas oblicuas o inclinadas pintadas en el carril advierten que ese carril está por terminar o cerrarse, obligando a incorporarse con precaución al carril indicado (izquierdo).",
+    "tip": "Flechas inclinadas en tu carril = cámbiate con cuidado hacia donde apuntan.",
+    "isTrap": false
+  },
+  {
+    "id": 94,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Si durante la conducción vehicular, un efectivo de la Policía de Tránsito le solicita al conductor someterse a una prueba de alcoholemia; la acción correcta del conductor es:",
+    "options": [
+      "Someterse a la prueba de alcoholemia, ya que está obligado a ello ante la solicitud del efectivo de la Policía de Tránsito.",
+      "Someterse o negarse a la prueba de alcoholemia, ya que no constituye una obligación del conductor realizarse dicha prueba.",
+      "Negarse a la prueba de alcoholemia, ya que únicamente es exigible si ha participado en un accidente de tránsito.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Todo conductor intervenido está legalmente obligado a someterse a la prueba de alcoholemia cuando la Policía de Tránsito lo solicite; negarse acarrea la máxima sanción.",
+    "tip": "Negarse al alcoholímetro se sanciona igual o peor que dar positivo.",
+    "isTrap": false
+  },
+  {
+    "id": 95,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "¿Cuál de las siguientes conductas no es una infracción de tránsito?",
+    "options": [
+      "Llevar las placas de rodaje en el lugar que no corresponde.",
+      "Seguir a los vehículos de emergencia y vehículos oficiales para avanzar más rápidamente.",
+      "Arrojar objetos en la vía pública que dificulten la circulación.",
+      "Detenerse totalmente en una señal de PARE cuando no hay peatones y/o vehículos circulando por la vía transversal."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Detenerse por completo ante una señal de PARE aun cuando la vía transversal esté vacía NO es una infracción: al contrario, es exactamente la conducta correcta y obligatoria.",
+    "tip": "Ojo con el 'NO es infracción': parar en PARE siempre es lo correcto.",
+    "isTrap": true
+  },
+  {
+    "id": 96,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Si un conductor sale de su propiedad y tiene que cruzar la acera e ingresar a una vía, la conducta correcta es:",
+    "options": [
+      "Dar preferencia de paso solo a los vehículos que circulan por la vía, pero no a los peatones.",
+      "Dar preferencia de paso a los vehículos que circulan por la vía y a los peatones que circulan por la acera.",
+      "Tocar el claxon para advertir a los peatones que circulen por la acera, que se detengan.",
+      "Salir rápidamente, a fin de evitar accidentes."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Al salir de una cochera o inmueble privado hacia la calle, careces de preferencia: debes ceder el paso primero a los peatones de la vereda y luego a los vehículos de la calzada.",
+    "tip": "Al salir de cochera, cedes paso a peatones y a vehículos.",
+    "isTrap": false
+  },
+  {
+    "id": 97,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "¿Qué significa una línea continua blanca pintada entre el carril de la derecha y la berma de una carretera?",
+    "options": [
+      "Un carril para motocicletas.",
+      "Una línea que divide el área peatonal y el área de vehículos.",
+      "Una línea que puede cruzarse para rebasar en caso de congestión.",
+      "Que no se debe conducir atravesándola, al menos que haya una situación de emergencia."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "La línea blanca continua de borde de calzada delimita el carril derecho respecto a la berma; no debe cruzarse salvo detención por emergencia o avería.",
+    "tip": "Línea blanca de borde = separa calzada de la berma (solo emergencia).",
+    "isTrap": false
+  },
+  {
+    "id": 98,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Si maneja de noche, hubiera neblina y tuviera luces rompenieblas, debe utilizar:",
+    "options": [
+      "Las luces bajas junto con las rompenieblas.",
+      "Solo las luces altas.",
+      "Solo las luces bajas.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Con neblina nocturna debes encender las luces bajas junto con los faros rompenieblas; nunca uses luces altas porque las gotas de niebla reflejan el haz y te encandilan.",
+    "tip": "En neblina: luces bajas + rompenieblas (jamás luces altas).",
+    "isTrap": false
+  },
+  {
+    "id": 99,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "En el caso representado en el siguiente gráfico ¿el vehículo rojo puede rebasar al azul?",
+    "options": [
+      "Puede hacerlo si no viene un vehículo en el sentido contrario.",
+      "Puede hacerlo solo si, el vehículo en sentido contrario está lejos y alcanza hacer la maniobra con seguridad.",
+      "No puede hacerlo.",
+      "Puede hacerlo por la izquierda."
+    ],
+    "correctIndex": 2,
+    "image": "q099.png",
+    "explanation": "En el gráfico, el vehículo rojo tiene de su lado la línea amarilla continua del eje central, por lo que tiene prohibido cruzar al otro carril para adelantar al auto azul.",
+    "tip": "Si de tu lado la línea amarilla es continua, no puedes adelantar.",
+    "isTrap": false
+  },
+  {
+    "id": 100,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-17",
+    "statement": "La siguiente señal (R-17), significa:",
+    "options": [
+      "Prohibido estacionar.",
+      "Prohibida la circulación de vehículos automotores.",
+      "Prohibida la circulación de autos particulares.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q100.png",
+    "explanation": "La señal reglamentaria R-17 (silueta frontal de automóvil dentro de círculo rojo tachado) prohíbe la circulación de toda clase de vehículos automotores.",
+    "tip": "R-17 = prohibida la circulación de vehículos automotores.",
+    "isTrap": false
+  },
+  {
+    "id": 101,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-4",
+    "statement": "Si usted se encuentra conduciendo su vehículo por una vía y antes de cruzar la intersección se encuentra con la señal R-4, esta le indica:",
+    "options": [
+      "Que la calle está clausurada.",
+      "Que está por ingresar a una vía de sentido contrario y no debe entrar.",
+      "Que debe parar totalmente antes de poder ingresar.",
+      "Ninguna de las alternativas es correcta"
+    ],
+    "correctIndex": 1,
+    "image": "q101.png",
+    "explanation": "La señal R-4 ('No entre', círculo rojo con franja horizontal blanca) indica que la vía a la que pretendes ingresar es de sentido contrario y está prohibido entrar.",
+    "tip": "R-4 = sentido contrario, prohibido ingresar.",
+    "isTrap": false
+  },
+  {
+    "id": 102,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-36",
+    "statement": "La siguiente señal (P-36), significa:",
+    "options": [
+      "Proximidad de un túnel.",
+      "Superficie deslizante.",
+      "Prender las luces bajas.",
+      "Mantener la distancia entre vehículos por seguridad."
+    ],
+    "correctIndex": 1,
+    "image": "q102.png",
+    "explanation": "La señal preventiva P-36 (auto con huellas zigzagueantes sobre rombo amarillo) advierte que el pavimento puede tornarse resbaladizo o deslizante.",
+    "tip": "P-36 = superficie deslizante.",
+    "isTrap": false
+  },
+  {
+    "id": 103,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-14",
+    "statement": "La siguiente señal (R-14), significa:",
+    "options": [
+      "Circular por el carril de la derecha.",
+      "Circular por el carril central.",
+      "Circular solo en el sentido indicado por la flecha.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q103.png",
+    "explanation": "La señal reglamentaria R-14 ('Sentido de tránsito', flecha blanca sobre rectángulo negro/rojo) obliga a circular únicamente en el sentido que señala la flecha.",
+    "tip": "R-14 = circular solo en el sentido de la flecha.",
+    "isTrap": false
+  },
+  {
+    "id": 104,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-11A",
+    "statement": "Si usted circula por una vía y se encuentra con la señal (R-11a) , ésta le indica:",
+    "options": [
+      "Que es una vía de tres carriles de un solo sentido.",
+      "Que es una vía de tres carriles y usted puede utilizar solo uno de ellos.",
+      "Que es una vía de tres carriles y usted puede utilizar los dos de la derecha.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q104.png",
+    "explanation": "En la señal R-11a se observan tres carriles donde el izquierdo va en sentido contrario y los dos derechos tienen flecha hacia arriba, indicando que puedes usar los dos de la derecha.",
+    "tip": "R-11a = vía de 3 carriles, dos habilitados a tu derecha.",
+    "isTrap": false
+  },
+  {
+    "id": 105,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-30C",
+    "statement": "La siguiente señal (R-30c) , significa:",
+    "options": [
+      "Que la velocidad máxima de la vía es de 50 km/h.",
+      "Que la velocidad mínima de la vía es de 50 km/h.",
+      "Que al salir de la vía por donde está circulando, la velocidad máxima es 50 km/h.",
+      "Que al salir de la vía por donde está circulando, la velocidad mínima es 50 km/h."
+    ],
+    "correctIndex": 2,
+    "image": "q105.png",
+    "explanation": "La señal R-30c incluye una flecha diagonal de salida junto a '50 km/h', regulando la velocidad máxima obligatoria al tomar la rampa o vía de salida.",
+    "tip": "R-30c = velocidad máxima de 50 km/h al salir de la vía.",
+    "isTrap": true
+  },
+  {
+    "id": 106,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-5-4",
+    "statement": "La siguiente señal (R-5-4), significa:",
+    "options": [
+      "Que la vía no continúa y los conductores deben girar a la izquierda.",
+      "Que la intersección contempla giros tangentes a la izquierda en ambos sentidos.",
+      "Que la intersección está en mantenimiento y que por el momento solo se puede girar a la izquierda.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q106.png",
+    "explanation": "La señal R-5-4 muestra dos flechas curvas opuestas que no se entrecruzan, indicando giros tangentes a la izquierda permitidos en ambos sentidos de la intersección.",
+    "tip": "R-5-4 = giros tangentes a la izquierda en ambos sentidos.",
+    "isTrap": false
+  },
+  {
+    "id": 107,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-9",
+    "statement": "La siguiente señal (R-9), significa:",
+    "options": [
+      "Que no está permitido girar en U.",
+      "Que está permitido el giro en U.",
+      "Que si desea puede girar a la izquierda.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q107.png",
+    "explanation": "La señal R-9 muestra la flecha en 'U' dentro de un círculo rojo SIN barra diagonal tachándola, por lo que autoriza expresamente el giro en U (R-10 es la que lo prohíbe).",
+    "tip": "Sin línea diagonal roja = permitido (R-9 permite giro en U).",
+    "isTrap": false
+  },
+  {
+    "id": 108,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-5-2",
+    "statement": "La siguiente señal (R-5-2), significa:",
+    "options": [
+      "Que la vía solo permite girar a la izquierda.",
+      "Prevención por bifurcación de la vía.",
+      "Que el carril por donde circula permite girar a la izquierda o seguir de frente.",
+      "No es una señal válida en el Perú."
+    ],
+    "correctIndex": 2,
+    "image": "q108.png",
+    "explanation": "La señal reglamentaria de control de carril R-5-2 (flecha bifurcada de frente y a la izquierda) indica que desde ese carril puedes seguir de frente o voltear a la izquierda.",
+    "tip": "R-5-2 = carril para seguir de frente o girar a la izquierda.",
+    "isTrap": false
+  },
+  {
+    "id": 109,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-20",
+    "statement": "La siguiente señal (R-20), significa:",
+    "options": [
+      "Que el peatón antes de cruzar debe mirar si se acercan autos por la derecha.",
+      "Que el conductor que viene por la derecha debe tener cuidado con los peatones.",
+      "Que los peatones deben circular por la izquierda.",
+      "Que los peatones deben circular por la derecha."
+    ],
+    "correctIndex": 2,
+    "image": "q109.png",
+    "explanation": "La señal R-20 ('Peatones a la izquierda') obliga a los peatones en carreteras o vías sin vereda a caminar por el lado izquierdo, de frente al tránsito vehicular para verlo venir.",
+    "tip": "R-20 = peatones deben caminar por la izquierda.",
+    "isTrap": false
+  },
+  {
+    "id": 110,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-40",
+    "statement": "La siguiente señal (R-40), significa:",
+    "options": [
+      "Crucero tipo cebra.",
+      "Control policial.",
+      "Pavimento deslizante.",
+      "Circular con luces bajas."
+    ],
+    "correctIndex": 3,
+    "image": "q110.png",
+    "explanation": "La señal R-40 muestra un faro proyectando haces inclinados hacia abajo dentro de un círculo rojo, obligando a circular con las luces bajas encendidas.",
+    "tip": "R-40 = obligación de circular con luces bajas.",
+    "isTrap": false
+  },
+  {
+    "id": 111,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-48",
+    "statement": "La siguiente señal (R-48), significa:",
+    "options": [
+      "Los peatones deben circular por la derecha y los camiones por la izquierda",
+      "Los peatones deben tener cuidado con los camiones.",
+      "Zona de carga y descarga.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q111.png",
+    "explanation": "La señal reglamentaria R-48 delimita una zona reservada exclusivamente para operaciones de carga y descarga de mercancías.",
+    "tip": "R-48 = zona de carga y descarga.",
+    "isTrap": false
+  },
+  {
+    "id": 112,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-49",
+    "statement": "La siguiente señal (R-49), significa:",
+    "options": [
+      "Está permitido cambiar de carril por la izquierda y por la derecha.",
+      "Se debe mantener la distancia de seguridad entre vehículos.",
+      "Está permitido cambiar de carril por la izquierda para adelantar.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q112.png",
+    "explanation": "La señal R-49 muestra dos autos separados por flechas horizontales entre ellos, ordenando mantener la distancia prudencial de seguridad respecto al vehículo que va delante.",
+    "tip": "R-49 = mantener distancia de seguridad entre vehículos.",
+    "isTrap": false
+  },
+  {
+    "id": 113,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-50",
+    "statement": "La siguiente señal (R-50), significa:",
+    "options": [
+      "Que si solo hay un carril tiene preferencia de paso el conductor que llegó primero.",
+      "Que si solo hay un carril tiene preferencia el conductor que está mirando la señal.",
+      "Que si solo hay un carril no tiene preferencia el que está mirando la señal y debe darle paso al del sentido contrario.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q113.png",
+    "explanation": "En tramos angostos de un solo carril, la señal R-50 tiene la flecha roja en tu sentido y negra en el opuesto: indica que NO tienes preferencia y debes ceder el paso al frente.",
+    "tip": "R-50: flecha roja de tu lado = tú esperas y cedes el paso.",
+    "isTrap": false
+  },
+  {
+    "id": 114,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-5-1",
+    "statement": "La señal (R-5-1), es:",
+    "options": [
+      "Una señal informativa.",
+      "Una señal preventiva.",
+      "Una señal de obligación.",
+      "No es una señal válida en el Perú."
+    ],
+    "correctIndex": 2,
+    "image": "q114.png",
+    "explanation": "Toda señal con código 'R-' sin barra roja tachada (como R-5-1, carril exclusivo de giro a la izquierda) es una señal reglamentaria de obligación.",
+    "tip": "Código R sin tachado = señal reglamentaria de obligación.",
+    "isTrap": false
+  },
+  {
+    "id": 115,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-3A",
+    "statement": "La señal (P-3a) , le indica al conductor que:",
+    "options": [
+      "Hay una curva y contra- curva a la izquierda.",
+      "Hay una curva y contra- curva a la derecha.",
+      "Hay una curva y contra- curva pronunciada a la derecha.",
+      "Hay una curva y contra- curva pronunciada a la izquierda."
+    ],
+    "correctIndex": 2,
+    "image": "q115.png",
+    "explanation": "La señal preventiva P-3a (trazos en ángulos rectos primero a la derecha y luego a la izquierda) advierte una curva y contracurva pronunciada hacia la derecha.",
+    "tip": "P-3a = curva y contracurva pronunciada a la derecha (ángulos rectos).",
+    "isTrap": false
+  },
+  {
+    "id": 116,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-5-1A",
+    "statement": "La siguiente señal (P-5-1a) , le advierte al conductor que:",
+    "options": [
+      "Se aproxima a una curva y contra-curva a la izquierda.",
+      "Se aproxima a una curva y contra-curva a la derecha.",
+      "Se aproxima a un camino sinuoso a la derecha.",
+      "Se aproxima a un camino sinuoso a la izquierda."
+    ],
+    "correctIndex": 3,
+    "image": "q116.png",
+    "explanation": "La señal P-5-1a muestra tres o más curvas sucesivas iniciando hacia la izquierda, advirtiendo la proximidad de un camino sinuoso a la izquierda.",
+    "tip": "P-5-1a = camino sinuoso que empieza hacia la izquierda.",
+    "isTrap": false
+  },
+  {
+    "id": 117,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-61",
+    "statement": "La siguiente señal (P-61), le advierte al conductor que:",
+    "options": [
+      "El sentido del tránsito es el que indica la flecha.",
+      "Se aproxima a una reducción de la vía en ambos sentidos.",
+      "Está circulando por una curva horizontal.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q117.png",
+    "explanation": "El delineador chevron P-61 (flecha negra sobre fondo amarillo) se instala en el borde exterior de una curva horizontal para guiar visualmente al conductor mientras la recorre.",
+    "tip": "P-61 = delineador chevron dentro de una curva horizontal.",
+    "isTrap": false
+  },
+  {
+    "id": 118,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-34",
+    "statement": "La siguiente señal (P-34), le advierte al conductor que:",
+    "options": [
+      "La vía está en mal estado y tiene baches.",
+      "Se aproxima a un resalto.",
+      "Se aproxima a un rompe muelles.",
+      "Se aproxima a un badén."
+    ],
+    "correctIndex": 3,
+    "image": "q118.png",
+    "explanation": "La señal preventiva P-34 muestra una depresión cóncava en el perfil de la vía, advirtiendo la proximidad de un badén (a diferencia del resalto convexo P-33A).",
+    "tip": "P-34 (hundido) = badén | P-33A (elevado) = resalto.",
+    "isTrap": false
+  },
+  {
+    "id": 119,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-60",
+    "statement": "La siguiente señal (P-60), es:",
+    "options": [
+      "Una señal turística.",
+      "Una señal informativa.",
+      "Una señal preventiva.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q119.png",
+    "explanation": "Aunque su forma es rectangular con franjas diagonales amarillas y negras ('obstáculo'), lleva el código P-60 porque pertenece al grupo de señales preventivas.",
+    "tip": "Empieza con 'P-' (P-60) = es señal preventiva.",
+    "isTrap": false
+  },
+  {
+    "id": 120,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-46",
+    "statement": "La siguiente señal (P-46), indica:",
+    "options": [
+      "Existencia de una ciclovía.",
+      "Autorización para el cruce de ciclistas.",
+      "Ciclistas en la vía.",
+      "Cercanía de una ciclovía."
+    ],
+    "correctIndex": 2,
+    "image": "q120.png",
+    "explanation": "La serie de ciclistas tiene tres variantes: P-46 (solo bicicleta) indica presencia de ciclistas circulando en la vía; P-46a es proximidad a cruce y P-46b ubicación del cruce.",
+    "tip": "Sin líneas = en la vía (P-46); 'a' = proximidad; 'b' = ubicación exacta.",
+    "isTrap": false
+  },
+  {
+    "id": 121,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-46A",
+    "statement": "La siguiente señal (P-46-a) , indica:",
+    "options": [
+      "Que los ciclistas deben usar la ciclovía.",
+      "Que nos aproximamos a un cruce de ciclovía.",
+      "Que la ciclovía es solo para los ciclistas.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 1,
+    "image": "q121.png",
+    "explanation": "La señal P-46a añade líneas segmentadas bajo la bicicleta en rombo amarillo, advirtiendo la proximidad (adelante) de un cruce de ciclovía.",
+    "tip": "Sufijo 'a' (P-46a, P-48a, P-49a) = PROXIMIDAD al cruce.",
+    "isTrap": false
+  },
+  {
+    "id": 122,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-46B",
+    "statement": "La siguiente señal (P-46b) , indica:",
+    "options": [
+      "Que los ciclistas deben detenerse en ese punto.",
+      "Que nos aproximamos a un cruce de ciclovía.",
+      "Que la ciclovía es solo para los ciclistas.",
+      "La ubicación de un cruce de ciclistas."
+    ],
+    "correctIndex": 3,
+    "image": "q122.png",
+    "explanation": "La señal P-46b (color verde limón fluorescente o con líneas del cruce junto a la esquina) marca la ubicación exacta donde se encuentra el cruce de ciclistas.",
+    "tip": "Sufijo 'b' (P-46b, P-48b, P-49b) = UBICACIÓN exacta del cruce.",
+    "isTrap": false
+  },
+  {
+    "id": 123,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-48",
+    "statement": "La siguiente señal (P-48), indica:",
+    "options": [
+      "Vía es de uso exclusivo de los peatones.",
+      "Zona con presencia de peatones.",
+      "Ubicación de un cruce escolar.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q123.png",
+    "explanation": "La señal P-48 (silueta de peatón sin líneas de cebra) advierte una zona con presencia constante de peatones en o junto a la vía.",
+    "tip": "P-48 (sin rayas) = zona con presencia de peatones.",
+    "isTrap": false
+  },
+  {
+    "id": 124,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-48A",
+    "statement": "La siguiente señal (P-48a) , indica:",
+    "options": [
+      "Vía es de uso exclusivo de peatones.",
+      "Proximidad a un cruce peatonal.",
+      "Ubicación de un cruce escolar.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q124.png",
+    "explanation": "La señal P-48a (peatón caminando hacia líneas de cruce en rombo) advierte con anticipación la proximidad a un cruce peatonal.",
+    "tip": "P-48a = proximidad a un cruce peatonal.",
+    "isTrap": false
+  },
+  {
+    "id": 125,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-48B",
+    "statement": "La siguiente señal (P-48-b) , indica:",
+    "options": [
+      "Ubicación de un cruce escolar.",
+      "Proximidad a una calzada.",
+      "Ubicación de un cruce peatonal.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q125.png",
+    "explanation": "La señal P-48b se coloca exactamente en el punto del paso cebra para señalar a los conductores la ubicación precisa del cruce peatonal.",
+    "tip": "P-48b = ubicación exacta del cruce peatonal.",
+    "isTrap": false
+  },
+  {
+    "id": 126,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-49",
+    "statement": "La siguiente señal (P-49), indica:",
+    "options": [
+      "Zona escolar.",
+      "Proximidad a un cruce peatonal.",
+      "Zona transitada.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "q126.png",
+    "explanation": "La señal P-49 (dos escolares caminando sin líneas de calzada) advierte que ingresas a una zona escolar, donde la velocidad máxima baja a 30 km/h.",
+    "tip": "P-49 (sin líneas) = zona escolar.",
+    "isTrap": false
+  },
+  {
+    "id": 127,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-49A",
+    "statement": "La siguiente señal (P-49a) , indica:",
+    "options": [
+      "Zona escolar.",
+      "Proximidad a un cruce escolar.",
+      "Ubicación de un cruce escolar.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q127.png",
+    "explanation": "La señal P-49a (dos escolares con líneas de paso) advierte anticipadamente la proximidad a un cruce escolar más adelante.",
+    "tip": "P-49a = proximidad a un cruce escolar.",
+    "isTrap": false
+  },
+  {
+    "id": 128,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-49B",
+    "statement": "La siguiente señal (P-49b) , indica:",
+    "options": [
+      "Zona transitada.",
+      "Proximidad a un cruce peatonal.",
+      "Ubicación de un cruce escolar",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q128.png",
+    "explanation": "La señal P-49b indica el punto o ubicación exacta en la calzada donde los escolares realizan el cruce.",
+    "tip": "P-49b = ubicación exacta de un cruce escolar.",
+    "isTrap": false
+  },
+  {
+    "id": 129,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-50",
+    "statement": "La siguiente señal (P-50), indica:",
+    "options": [
+      "Zona de deportes.",
+      "Proximidad a campo deportivo.",
+      "Proximidad a zona urbana.",
+      "Niños jugando."
+    ],
+    "correctIndex": 3,
+    "image": "q129.png",
+    "explanation": "La señal preventiva P-50 (silueta de niño corriendo tras una pelota) advierte la cercanía de parques o áreas con niños jugando.",
+    "tip": "P-50 = niños jugando.",
+    "isTrap": false
+  },
+  {
+    "id": 130,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-51",
+    "statement": "La siguiente señal (P-51), indica:",
+    "options": [
+      "Zona de parqueo de vehículos pesados.",
+      "Proximidad a zona rural.",
+      "Maquinaria agrícola en la vía.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q130.png",
+    "explanation": "La señal preventiva P-51 (silueta de un tractor) advierte el tránsito o cruce frecuente de maquinaria agrícola lenta en la vía.",
+    "tip": "P-51 = maquinaria agrícola en la vía.",
+    "isTrap": false
+  },
+  {
+    "id": 131,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-53",
+    "statement": "La siguiente señal (P-53), indica:",
+    "options": [
+      "Proximidad a un establo.",
+      "Proximidad a zona agrícola.",
+      "Animales en la vía.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q131.png",
+    "explanation": "La señal preventiva P-53 (silueta de vacuno) es muy común en carreteras de Puno y advierte la posible presencia o cruce de animales domésticos/ganado en la vía.",
+    "tip": "P-53 = animales en la vía.",
+    "isTrap": false
+  },
+  {
+    "id": 132,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-55",
+    "statement": "La siguiente señal (P-55), indica:",
+    "options": [
+      "Semáforo malogrado.",
+      "Proximidad a un semáforo.",
+      "Semáforos en ola verde.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q132.png",
+    "explanation": "La señal preventiva P-55 (semáforo tricolor dentro de rombo amarillo) advierte con anticipación la proximidad de una intersección regulada por semáforo.",
+    "tip": "P-55 = proximidad a un semáforo.",
+    "isTrap": false
+  },
+  {
+    "id": 133,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-58",
+    "statement": "La siguiente señal (P-58), le indica:",
+    "options": [
+      "Que usted se aproxima a una señal de PARE.",
+      "Que usted debe parar donde está la señal P-58.",
+      "Que se trata de un PARE, pero puede seguir adelante.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "q133.png",
+    "explanation": "La señal P-58 muestra un octágono rojo de PARE con una flecha hacia arriba dentro de un rombo amarillo: advierte que más adelante encontrarás una señal de PARE.",
+    "tip": "P-58 = proximidad a una señal de PARE (prepara la frenada).",
+    "isTrap": false
+  },
+  {
+    "id": 134,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-59",
+    "statement": "La siguiente señal (P-59), le indica:",
+    "options": [
+      "Que usted se aproxima a una señal de CEDA EL PASO.",
+      "Que usted debe ceder el paso donde está la señal P- 59.",
+      "Que se trata de un PARE, pero puede seguir adelante.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "q134.png",
+    "explanation": "La señal P-59 muestra un triángulo invertido con flecha hacia arriba dentro de un rombo amarillo: advierte que más adelante encontrarás una señal de CEDA EL PASO.",
+    "tip": "P-59 = proximidad a una señal de CEDA EL PASO.",
+    "isTrap": false
+  },
+  {
+    "id": 135,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-41",
+    "statement": "La siguiente señal (P-41), le indica:",
+    "options": [
+      "Que usted se aproxima a una zona de camiones.",
+      "Que usted debe encender sus luces pues se aproxima a una zona con poca visibilidad.",
+      "Que usted se aproxima a un túnel.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q135.png",
+    "explanation": "La señal preventiva P-41 (arco negro de entrada sobre rombo amarillo) advierte al conductor que se aproxima a un túnel (donde deberá encender luces bajas).",
+    "tip": "P-41 = proximidad a un túnel.",
+    "isTrap": false
+  },
+  {
+    "id": 136,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-45",
+    "statement": "La siguiente señal (P-45), indica:",
+    "options": [
+      "Proximidad a un aeropuerto.",
+      "Proximidad a una pista de aviones.",
+      "Vuelo de aviones a baja altura.",
+      "Aviones que generan ruido."
+    ],
+    "correctIndex": 2,
+    "image": "q136.png",
+    "explanation": "La señal preventiva P-45 (silueta de avión inclinado) advierte el vuelo de aviones a baja altura cerca de cabeceras de pista, para evitar sobresaltos por el ruido.",
+    "tip": "P-45 = vuelo de aviones a baja altura.",
+    "isTrap": false
+  },
+  {
+    "id": 137,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-52",
+    "statement": "La siguiente señal (P-52), le indica:",
+    "options": [
+      "Que usted debe dar prioridad de paso a las ambulancias.",
+      "Que usted debe dar prioridad de paso a los bomberos.",
+      "Que se aproxima a una salida de vehículos de bomberos.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q137.png",
+    "explanation": "La señal preventiva P-52 (camión autobomba en rombo amarillo) advierte que te aproximas a una estación o salida de vehículos de bomberos.",
+    "tip": "P-52 = proximidad a salida de vehículos de bomberos.",
+    "isTrap": false
+  },
+  {
+    "id": 138,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-66",
+    "statement": "La siguiente señal (P-66), le indica:",
+    "options": [
+      "Que se aproxima un desierto.",
+      "Que se aproxima una zona donde hay ráfagas de viento lateral.",
+      "Que se acerca a una zona de arenamiento en la vía.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q138.png",
+    "explanation": "La señal preventiva P-66 (manga de viento inclinada) advierte zonas expuestas a fuertes ráfagas de viento lateral que pueden desestabilizar el vehículo.",
+    "tip": "P-66 (manga de viento) = ráfagas de viento lateral.",
+    "isTrap": false
+  },
+  {
+    "id": 139,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-66A",
+    "statement": "La siguiente señal (P-66a) , le indica:",
+    "options": [
+      "Que se aproxima una tormenta.",
+      "Que está pasando por una zona donde hay ráfagas de viento lateral.",
+      "Que se acerca a una zona de arenamiento en la vía.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q139.png",
+    "explanation": "La señal preventiva P-66a (auto junto a duna/viento con arena sobre la pista) advierte que te acercas a un tramo con arenamiento en la calzada.",
+    "tip": "P-66a = zona de arenamiento en la vía.",
+    "isTrap": false
+  },
+  {
+    "id": 140,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-1A",
+    "statement": "Si al conducir su vehículo se encuentra con la señal vertical que se muestra, usted debe entender que:",
+    "options": [
+      "La vía está interrumpida y debe tomar el camino alternativo que muestra la señal.",
+      "En la siguiente intersección está prohibido girar a la izquierda y por lo tanto, si desea seguir esa ruta debe tomar el camino alternativo que muestra la señal.",
+      "En la siguiente intersección está prohibido girar a la derecha y por lo tanto, si desea seguir esa ruta debe tomar el camino alternativo que muestra la señal.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q140.png",
+    "explanation": "Esta señal informativa de preseñalización muestra un 'prohibido girar a la izquierda' en el cruce próximo y traza el recorrido alternativo (doblar antes a la derecha) para tomar esa avenida.",
+    "tip": "Indica la ruta alternativa antes del cruce porque adelante no se puede girar a la izquierda.",
+    "isTrap": false
+  },
+  {
+    "id": 141,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-1B",
+    "statement": "Si al conducir su vehículo se encuentra con la señal vertical que se muestra, usted debe entender que:",
+    "options": [
+      "Si quiere girar a la izquierda debe pasar la intersección y dar la vuelta a la manzana.",
+      "En la siguiente intersección está prohibido girar a la izquierda y por lo tanto, si desea seguir esa ruta debe hacerlo una cuadra antes.",
+      "En esa dirección hay una zona de parqueo.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "q141.png",
+    "explanation": "Esta señal informativa tipo 'oreja' o vuelta a la manzana indica que para ir a la izquierda debes cruzar primero la intersección de frente y luego girar tres veces a la derecha alrededor de la cuadra.",
+    "tip": "Cruza primero la intersección y da la vuelta a la manzana.",
+    "isTrap": false
+  },
+  {
+    "id": 142,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-14",
+    "statement": "La siguiente señal (I-14), significa:",
+    "options": [
+      "Señal de hostal.",
+      "Señal de hospedaje.",
+      "Señal de hospital.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q142.png",
+    "explanation": "La señal informativa de servicios generales I-14 (cama blanca con una cruz o letra H sobre fondo azul) indica la ubicación o cercanía de un hospital o centro médico.",
+    "tip": "I-14 = Hospital (el hospedaje muestra solo una cama sin cruz).",
+    "isTrap": false
+  },
+  {
+    "id": 143,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-31",
+    "statement": "La siguiente señal (I-31), significa:",
+    "options": [
+      "Proximidad de una bahía de taxis.",
+      "Proximidad a un estacionamiento permitido.",
+      "Proximidad de una zona de parqueo para vecinos.",
+      "Proximidad de un estacionamiento para emergencias."
+    ],
+    "correctIndex": 3,
+    "image": "q143.png",
+    "explanation": "La señal informativa I-31 indica la proximidad de una bahía o zona de detención/estacionamiento destinada exclusivamente para casos de emergencia en carretera.",
+    "tip": "I-31 = proximidad de estacionamiento para emergencias.",
+    "isTrap": false
+  },
+  {
+    "id": 144,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-9",
+    "statement": "La siguiente señal (I-9), significa:",
+    "options": [
+      "Zona de control policial.",
+      "Zona de control de aduanas.",
+      "Zona militar.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q144.png",
+    "explanation": "La señal informativa I-9 informa al conductor que está ingresando o circulando junto a una zona militar (donde suelen regir restricciones de parada o velocidad).",
+    "tip": "I-9 = zona militar.",
+    "isTrap": false
+  },
+  {
+    "id": 145,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-18",
+    "statement": "La siguiente señal (I-18), se utiliza para indicar:",
+    "options": [
+      "Cercanía a una ferretería.",
+      "Cercanía a un servicio mecánico.",
+      "Cercanía a un grifo.",
+      "Ninguna de las alternativas es correcta"
+    ],
+    "correctIndex": 1,
+    "image": "q145.png",
+    "explanation": "La señal de servicios generales I-18 (llave inglesa negra sobre recuadro blanco con marco azul) indica la cercanía de un taller o servicio mecánico automotriz.",
+    "tip": "I-18 (llave inglesa) = servicio mecánico.",
+    "isTrap": false
+  },
+  {
+    "id": 146,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-19",
+    "statement": "La siguiente señal (I-19), se utiliza para indicar:",
+    "options": [
+      "Cercanía a un servicio mecánico.",
+      "Cercanía a una tienda.",
+      "Cercanía a un grifo.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "q146.png",
+    "explanation": "La señal de servicios generales I-19 (surtidor de gasolina) informa la cercanía de una estación de servicio o grifo de combustible.",
+    "tip": "I-19 (surtidor) = cercanía a un grifo.",
+    "isTrap": false
+  },
+  {
+    "id": 147,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "I-20",
+    "statement": "La siguiente señal (I-20), se utiliza para indicar:",
+    "options": [
+      "Cercanía a un servicio mecánico.",
+      "Cercanía a una zona donde debe circular con cadenas en las llantas.",
+      "Cercanía a un grifo.",
+      "Cercanía a una llantería."
+    ],
+    "correctIndex": 3,
+    "image": "q147.png",
+    "explanation": "La señal de servicios generales I-20 (neumático o llanta) informa la cercanía de un taller de reparación de neumáticos o llantería.",
+    "tip": "I-20 (llanta) = cercanía a una llantería.",
+    "isTrap": false
+  },
+  {
+    "id": 148,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "R-16A",
+    "statement": "La siguiente señal (R-16a) , se utiliza para indicar:",
+    "options": [
+      "Fin de la restricción de circulación de automotores.",
+      "Fin de la restricción de prohibido adelantar.",
+      "Fin de la restricción de circulación en doble sentido.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q148.png",
+    "explanation": "La señal R-16a muestra los dos autos de 'prohibido adelantar' en gris atravesados por una banda diagonal negra/gris, indicando el FIN de la prohibición de adelantar.",
+    "tip": "Sufijo 'a' con franja negra/gris en R-16a = FIN de prohibido adelantar.",
+    "isTrap": false
+  },
+  {
+    "id": 149,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "El comportamiento del conductor como usuario de la vía, debe estar orientado a:",
+    "options": [
+      "Valor por la vida.",
+      "Respeto por la integridad física del resto de los usuarios.",
+      "Respeto a la autoridad encargada de la vigilancia y disciplina de tráfico.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "La conducción responsable en la vía pública se fundamenta en tres pilares: el valor supremo de la vida, el respeto a la integridad de los demás y el acatamiento a la autoridad.",
+    "tip": "Vida + integridad de todos + respeto a la autoridad.",
+    "isTrap": true
+  },
+  {
+    "id": 150,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Son considerados usuarios vulnerables de la vía y por tanto merecen especial protección:",
+    "options": [
+      "Peatones, niños, adultos mayores, personas con movilidad reducida, ciclistas.",
+      "Únicamente los peatones y ciclistas.",
+      "Únicamente los peatones y niños.",
+      "Todas las alternativas son correctas, con excepción de los ciclistas."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "El Reglamento reconoce como usuarios vulnerables con protección prioritaria a peatones, niños, adultos mayores, personas con movilidad reducida y ciclistas.",
+    "tip": "Usuarios vulnerables incluye peatones, niños, ancianos, discapacidad y ciclistas.",
+    "isTrap": false
+  },
+  {
+    "id": 151,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-61",
+    "statement": "La siguiente señal (P-61), muestra:",
+    "options": [
+      "Flechas retroreflectivas que indican peligro.",
+      "Delineadores de curva, que guían al conductor.",
+      "Advertencia al conductor sobre la proximidad de un puente.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "q151.png",
+    "explanation": "Los paneles P-61 con puntas de flecha negras sobre fondo amarillo retroreflectivo son delineadores de curva horizontal que guían la trayectoria del conductor.",
+    "tip": "P-61 = delineadores de curva que guían al conductor.",
+    "isTrap": false
+  },
+  {
+    "id": 152,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Si usted es titular de una licencia particular A-I, está autorizado a conducir el siguiente vehículo:",
+    "options": [
+      "Camión, tipo volquete.",
+      "Ómnibus, tipo panorámico.",
+      "Mototaxi.",
+      "Automóvil, tipo sedan."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "La licencia particular Clase A - Categoría I habilita para conducir vehículos particulares de categorías M1 (sedán, SUV, hatchback), M2 particulares y N1 (pick-up/furgón liviano), nunca volquetes, buses ni motos.",
+    "tip": "A-I = autos y camionetas particulares (ej. automóvil sedán).",
+    "isTrap": false
+  },
+  {
+    "id": 153,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Mientras la persona conduce, le está permitido:",
+    "options": [
+      "Compartir su asiento con un niño, siempre y cuando éste sea menor de un año de edad.",
+      "Que otra persona tome el control de la dirección del vehículo, siempre y",
+      "Conducir con una mano sobre el volante de dirección, cuando es necesario accionar algún comando del vehículo, como realizar los cambios de velocidad.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Por regla debes llevar ambas manos en el volante, permitiéndose retirar una mano únicamente por el instante necesario para pasar cambios o accionar comandos del vehículo.",
+    "tip": "Ambas manos al volante, salvo el instante de meter cambio o comando.",
+    "isTrap": false
+  },
+  {
+    "id": 154,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "El conductor está ________ a ___________ a las pruebas que le solicite el Efectivo de la Policía Nacional del Perú, asignado al control del tránsito, para determinar su estado de intoxicación por alcohol, drogas, estupefacientes u otros tóxicos",
+    "options": [
+      "En su derecho - negarse.",
+      "Facultado - Rechazar.",
+      "Obligado - someterse.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Según el RNT, todo conductor está legalmente OBLIGADO a SOMETERSE a las pruebas de alcoholemia o toxicológicas que requiera la Policía de Tránsito.",
+    "tip": "Siempre OBLIGADO a SOMETERSE al dosaje/alcoholímetro.",
+    "isTrap": false
+  },
+  {
+    "id": 155,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Ante un conductor con evidente discapacidad física, la cual no figura en el rubro de restricciones de su licencia de conducir, procede:",
+    "options": [
+      "Que la Policía de Tránsito intervenga a dicho conductor y que la autoridad que expidió la licencia de conducir ordene su reexaminación.",
+      "Que la autoridad competente expida un permiso excepcional para dicho conductor.",
+      "Que la Policía de Tránsito expida un permiso excepcional para dicho conductor.",
+      "Que la Policía de Tránsito otorgue a dicho conductor un plazo prudencial para que continúe conduciendo."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Si un conductor presenta una discapacidad física evidente que no consta en las restricciones de su brevete, la PNP lo interviene y la autoridad emisora dispone su reexaminación médica.",
+    "tip": "Discapacidad no registrada en brevete = intervención PNP y reexaminación.",
+    "isTrap": false
+  },
+  {
+    "id": 156,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Una persona con discapacidad física puede obtener una licencia de conducir particular?",
+    "options": [
+      "Sí, siempre y cuando dicha discapacidad pueda ser superada con algún corrector que establezca alguna de las restricciones que prevé la norma vigente.",
+      "No, está terminantemente prohibido.",
+      "Depende del criterio del centro de emisión de la licencia de conducir.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Sí puede obtener licencia particular toda persona cuya discapacidad física pueda compensarse con prótesis, lentes, audífonos o adaptaciones del vehículo consignadas como restricción.",
+    "tip": "Sí puede, con el corrector o adaptación indicada en restricciones.",
+    "isTrap": false
+  },
+  {
+    "id": 157,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Puede una persona menor de edad conducir un vehículo?",
+    "options": [
+      "Nunca.",
+      "Sí, siempre y cuando vaya acompañada de una personas mayor de edad y titular de una licencia de conducir.",
+      "No, salvo que conduzca un vehículo de dimensión reducida.",
+      "Sí, siempre y cuando sea mayor de 16 años y cuente con licencia de conducir o permiso provisional, conforme a lo dispuesto en el Reglamento Nacional del Sistema de Emisión de Licencias de Conducir."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Excepcionalmente, los mayores de 16 años emancipados (por matrimonio o título oficial que les dé capacidad civil plena) pueden obtener licencia A-I conforme al Reglamento de Licencias.",
+    "tip": "Mayores de 16 años con capacidad civil según el Reglamento de Licencias.",
+    "isTrap": true
+  },
+  {
+    "id": 158,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Es una obligación general de tránsito que, los ____________ circulen respetando los mensajes de _______________, las instrucciones de los Efectivos de la Policía de Tránsito y el mandato de las normas legales y reglamentarias correspondientes.",
+    "options": [
+      "Peatones - los letreros instalados en las vías públicas.",
+      "Los usuarios de la vía pública - los dispositivos de control de tránsito.",
+      "Vehículos - los medios de comunicación.",
+      "Menores de edad - los adultos mayores."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Todos los usuarios de la vía pública (conductores, peatones y ciclistas) tienen el deber general de respetar los dispositivos de control de tránsito, a la PNP y las normas.",
+    "tip": "Usuarios de la vía pública → dispositivos de control de tránsito.",
+    "isTrap": false
+  },
+  {
+    "id": 159,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Marque la afirmación incorrecta:",
+    "options": [
+      "Está prohibido arrojar, depositar o abandonar objetos en la vía pública, o cualquier otro obstáculo que pueda dificultar la circulación.",
+      "El conductor debe mantener el vehículo que conduce con el combustible necesario para evitar detenciones en la vía.",
+      "Los vehículos deben circular en vías urbanas con las luces bajas las 24 horas del día.",
+      "En caso de haber agua en la calzada, el conductor de un vehículo debe tomar las precauciones, para evitar que ésta pueda mojar la acera y los peatones."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En el Perú NO es obligatorio llevar luces bajas las 24 horas en vías urbanas (esa obligación de día aplica en carreteras/red vial nacional); por eso la opción 'c' es la afirmación INCORRECTA.",
+    "tip": "Ojo: pide la INCORRECTA. En ciudad no es obligatorio luces bajas de día.",
+    "isTrap": true
+  },
+  {
+    "id": 160,
+    "topic": "VELOCIDAD",
+    "topicLabel": "Límites de Velocidad",
+    "signalCode": "",
+    "statement": "¿Si al conducir por una avenida se encuentra con una señal en la vía que indica un límite máximo de 50 km/h, sin embargo, conforme a lo dispuesto en la norma el límite máximo de velocidad en dicha vía es de 60 km/h; usted:",
+    "options": [
+      "Debe obedecer la señal de velocidad instalada en la vía.",
+      "Puede ir a una velocidad máxima de 60 km/h.",
+      "Debe ir a una velocidad máxima de 60 km/h.",
+      "Debe ir a una velocidad entre 50 y 60 km/h."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La señalización específica instalada en la vía prevalece siempre sobre la regla general de velocidad: si en una avenida de 60 km/h hay una señal de 50 km/h, debes ir máximo a 50 km/h.",
+    "tip": "La señal instalada en la vía manda sobre el límite general.",
+    "isTrap": false
+  },
+  {
+    "id": 161,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Sobre la conducción en retroceso, marque la opción correcta:",
+    "options": [
+      "Está prohibida, salvo en casos estrictamente justificados.",
+      "Nunca debe realizarse.",
+      "Está permitida",
+      "Está permitida, salvo en carreteras."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Circular marcha atrás (en retroceso) está prohibido salvo cuando sea estrictamente indispensable para estacionar, incorporarse o salvar un obstáculo donde no se pueda girar.",
+    "tip": "Retroceso = prohibido, salvo maniobra estrictamente justificada.",
+    "isTrap": false
+  },
+  {
+    "id": 162,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "El uso de la luz ___________ es obligatorio en __________ , debiendo cambiar por luz ____________ momentos previos al cruce con otro vehículo que circule en sentido contrario.",
+    "options": [
+      "Baja - carreteras - alta.",
+      "Alta - vías urbanas - baja.",
+      "Rompenieblas - carreteras - baja.",
+      "Alta - carreteras - baja."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "De noche en carreteras sin iluminación es obligatorio usar luces altas para ver a distancia, cambiando obligatoriamente a luces bajas antes de cruzarse con otro vehículo para no deslumbrarlo.",
+    "tip": "Carretera de noche: luz ALTA, y bajas al cruzarte con otro auto.",
+    "isTrap": false
+  },
+  {
+    "id": 163,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "Indique la conducta permitida:",
+    "options": [
+      "El estacionamiento de un vehículo a la salida de salas de espectáculos en funcionamiento.",
+      "El estacionamiento de un vehículo de emergencia en un lugar no permitido, si ello fuera imprescindible.",
+      "El estacionamiento de un vehículo después de 1 metro de un paso peatonal.",
+      "El estacionamiento de un vehículo sobre las aceras."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Los vehículos de emergencia en cumplimiento urgente de sus funciones están facultados a estacionarse excepcionalmente en zonas prohibidas si ello resulta imprescindible.",
+    "tip": "Solo un vehículo de emergencia en servicio imprescindible puede estacionar ahí.",
+    "isTrap": false
+  },
+  {
+    "id": 164,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Se considera el abandono de un vehículo cuando:",
+    "options": [
+      "El vehículo está estacionado en un lugar permitido en la vía pública, pero sin conductor por un tiempo mayor de 72 horas.",
+      "El vehículo está estacionado en un lugar permitido en la vía pública, pero sin conductor por un tiempo mayor de 96 horas.",
+      "El vehículo está estacionado en un lugar permitido en la vía pública, pero sin conductor y por un tiempo mayor de 48 horas.",
+      "La norma de tránsito no establece nada sobre el abandono del vehículo."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En un lugar donde SÍ está permitido estacionar, un vehículo sin conductor pasa a considerarse legalmente abandonado tras permanecer más de 48 horas continuas (24 h en zonas rígidas y 1 h en vías rápidas).",
+    "tip": "En lugar permitido = abandono a las 48 horas.",
+    "isTrap": true
+  },
+  {
+    "id": 165,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Al transportar carga en su vehículo, usted debe:",
+    "options": [
+      "Asegurarse, en caso la carga sobresalga lateralmente de la carrocería, esté bien sujeta.",
+      "Evitar todo riesgo de caída de la carga que sobresale lateralmente de la carrocería.",
+      "Tratar que la carga no sea arrastrada.",
+      "Asegurarse que la carga no sobrepase las dimensiones de la carrocería."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "En vehículos particulares la carga transportada jamás debe sobresalir de las dimensiones laterales, delanteras ni posteriores de la carrocería.",
+    "tip": "La carga no debe sobrepasar las dimensiones de la carrocería.",
+    "isTrap": false
+  },
+  {
+    "id": 166,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Sobre la emisión vehicular de sustancias contaminantes, marque la opción correcta:",
+    "options": [
+      "Está permitida.",
+      "Está prohibida, en un índice superior al límite máximo que permite la norma.",
+      "Está prohibida en el ámbito urbano.",
+      "La norma no regula sobre ello."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Todo motor a combustión emite gases, pero la norma prohíbe circular emitiendo contaminantes o humos en concentraciones que superen los Límites Máximos Permisibles (LMP).",
+    "tip": "Prohibido emitir contaminantes por encima del límite máximo legal.",
+    "isTrap": false
+  },
+  {
+    "id": 167,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "La autoridad competente, ______________ puede prohibir o restringir _____________________ en determinadas vías públicas.",
+    "options": [
+      "Cuando la situación lo justifique - la circulación o estacionamiento de vehículos.",
+      "Aun cuando la situación lo justifique no - circulación o estacionamiento de vehículos.",
+      "No se encuentra facultada ni - circulación de vehículos",
+      "Únicamente con el consentimiento del conductor - circulación de vehículos."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Las municipalidades, el MTC o la PNP pueden restringir o cerrar temporal o permanentemente la circulación o el estacionamiento cuando obras, eventos o seguridad vial lo justifiquen.",
+    "tip": "La autoridad puede restringir circulación o estacionamiento si se justifica.",
+    "isTrap": false
+  },
+  {
+    "id": 168,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Si al conducir en una carretera de noche se aproxima un vehículo en sentido contrario; usted debe:",
+    "options": [
+      "Cambiar de luces bajas a luces altas",
+      "Encender las luces de emergencia.",
+      "Cambiar de luces altas a luces bajas.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Al aproximarse otro vehículo de frente en una carretera de noche, debes bajar las luces de altas a bajas a una distancia prudencial para evitar cegar al conductor contrario.",
+    "tip": "Auto de frente en carretera nocturna = cambia de altas a bajas.",
+    "isTrap": false
+  },
+  {
+    "id": 169,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "La detención de un vehículo debe efectuarse:",
+    "options": [
+      "En el sentido contrario a la circulación y en el carril izquierdo de la vía.",
+      "En el sentido de la circulación y en el carril derecho de la vía, utilizando las luces altas.",
+      "En el sentido de la circulación y en el carril izquierdo de la vía, utilizando las luces intermitentes.",
+      "En el sentido de la circulación y en el carril derecho de la vía, utilizando las luces intermitentes."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Para detener brevemente el vehículo debes orillarte en el mismo sentido del tránsito, pegado al carril derecho y encendiendo las luces intermitentes de emergencia.",
+    "tip": "Detención = sentido de la vía + carril derecho + intermitentes.",
+    "isTrap": false
+  },
+  {
+    "id": 170,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "En caso de un accidente de tránsito con daños personales y/o materiales los participantes deben:",
+    "options": [
+      "Acudir a la estación de bomberos.",
+      "Llamar a un familiar.",
+      "Solicitar la intervención de la autoridad policial.",
+      "Abandonar el lugar donde ocurrió el accidente."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Si ocurre un accidente con heridos o daños materiales, los conductores implicados deben detenerse, prestar auxilio y solicitar de inmediato la intervención de la Policía Nacional.",
+    "tip": "En accidente con daños, solicita siempre intervención policial.",
+    "isTrap": false
+  },
+  {
+    "id": 171,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "El conductor antes de iniciar la conducción de un vehículo no está obligado a:",
+    "options": [
+      "Portar la tarjeta de identificación vehicular del vehículo que conduce.",
+      "Portar y exhibir la Placa Única de Rodaje.",
+      "Constatar que el vehículo tiene SOAT vigente.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Pregunta trampa con doble negación ('NO está obligado a'): como las opciones a, b y c SÍ son obligaciones reales del conductor, la respuesta correcta es 'Ninguna de las alternativas es correcta'.",
+    "tip": "¡Trampa! Como a, b y c SÍ son obligatorias, marca 'Ninguna'.",
+    "isTrap": true
+  },
+  {
+    "id": 172,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "La faculta y autoriza la circulación del vehículo por la vía pública, identifica el bien, y, por ende, al titular responsable de las acciones que deriven de su propiedad.",
+    "options": [
+      "Tarjeta de identificación vehicular.",
+      "Municipalidad provincial.",
+      "La Superintendencia Nacional de Aduanas y de Administración Tributaria - SUNAT.",
+      "Placa Única Nacional de Rodaje."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "La Placa Única Nacional de Rodaje es el elemento oficial externo que autoriza al vehículo a circular e identifica legalmente al bien y a su propietario responsable.",
+    "tip": "Identifica externamente al vehículo y autoriza su circulación = Placa de Rodaje.",
+    "isTrap": false
+  },
+  {
+    "id": 173,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "A fin de determinar la presencia de alcohol o sustancias estupefacientes en el conductor, el efectivo de la Policía de Tránsito puede exigirle al momento de la intervención:",
+    "options": [
+      "Que realice pruebas de coordinación y equilibrio.",
+      "Uso del alcoholímetro.",
+      "Prueba de alcoholemia.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Para comprobar ebriedad o consumo de drogas, el efectivo policial puede exigir pruebas de equilibrio/coordinación, soplar el alcoholímetro y/o pasar examen de sangre (dosaje etílico).",
+    "tip": "La PNP puede exigir equilibrio, alcoholímetro y prueba de alcoholemia.",
+    "isTrap": true
+  },
+  {
+    "id": 174,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿El Reglamento Nacional de Tránsito considera la reincidencia en las infracciones de tránsito?",
+    "options": [
+      "No, el conductor puede cometer la misma infracción varias veces y la sanción será la misma.",
+      "Si, cuando el conductor comete la misma infracción dentro de los 12 meses será sancionado con el doble de la multa.",
+      "Solo en los casos en que se cometan infracciones gravísimas.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Sí existe reincidencia en el RNT: cometer exactamente la misma infracción por segunda vez dentro de los 12 meses siguientes duplica el monto de la multa.",
+    "tip": "Reincidencia = misma falta dentro de 12 meses → doble multa.",
+    "isTrap": true
+  },
+  {
+    "id": 175,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Después de qué tiempo de haber cometido la misma infracción se llama reincidencia y es sancionada con el doble de la multa establecida?",
+    "options": [
+      "06 meses.",
+      "12 meses.",
+      "24 meses.",
+      "35 meses."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "El plazo de reincidencia previsto en el Reglamento Nacional de Tránsito para sancionar con el doble de la multa es dentro de los 12 meses desde que quedó firme la sanción anterior.",
+    "tip": "Plazo de reincidencia en tránsito = 12 meses.",
+    "isTrap": true
+  },
+  {
+    "id": 176,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "Si a un conductor infractor le suspendieron su licencia de conducir, éste se encuentra facultado para:",
+    "options": [
+      "Tramitar el duplicado de su licencia de conducir.",
+      "Tramitar la revalidación de su licencia de conducir.",
+      "Tramitar la recategorización de su licencia de conducir.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Mientras una licencia está suspendida, el infractor está inhabilitado para realizar cualquier trámite de duplicado, revalidación o recategorización; por tanto, 'Ninguna es correcta'.",
+    "tip": "Con licencia suspendida no puedes duplicar, revalidar ni recategorizar.",
+    "isTrap": true
+  },
+  {
+    "id": 177,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "",
+    "statement": "Las __________________ tienen por función informar a los usuarios sobre los servicios generales existentes próximos a la vía, tales como teléfono, hospedaje, restaurante, primeros auxilios, estación de combustibles, talleres, y otros.",
+    "options": [
+      "Señales de localización.",
+      "Señales de salida inmediata.",
+      "Señales de servicios generales.",
+      "Señales ordinarias"
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Dentro de las señales informativas (fondo azul con recuadro blanco), las 'señales de servicios generales' indican grifos, hospitales, talleres, restaurantes, hospedajes o teléfonos.",
+    "tip": "Grifo, hospital, taller, hotel = señales de servicios generales.",
+    "isTrap": false
+  },
+  {
+    "id": 178,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "¿Constituye una infracción tramitar el duplicado de una licencia de conducir que se encuentra retenida?",
+    "options": [
+      "No constituye una infracción.",
+      "Solo cuando la licencia de conducir ha sido retenida por la comisión de una infracción muy grave.",
+      "Si, constituye una infracción.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "Tramitar maliciosamente un duplicado cuando tu brevete ha sido retenido o suspendido por la autoridad es una infracción muy grave que acarrea multa e inhabilitación.",
+    "tip": "Pedir duplicado de brevete retenido = sí es infracción grave/muy grave.",
+    "isTrap": false
+  },
+  {
+    "id": 179,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Las marcas en el pavimento constituyen la señalización ___________ y se emplean para _____________ la circulación.",
+    "options": [
+      "Horizontal - reglamentar.",
+      "Vertical - reglamentar.",
+      "Más importante - mejorar.",
+      "Menos importante - adornar."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "Las marcas pintadas sobre la pista conforman la señalización HORIZONTAL y sirven para REGLAMENTAR, encauzar y advertir la circulación vehicular y peatonal.",
+    "tip": "Marcas en el pavimento = señalización horizontal para reglamentar.",
+    "isTrap": false
+  },
+  {
+    "id": 180,
+    "topic": "DEFINICIONES",
+    "topicLabel": "Definiciones de Vía",
+    "signalCode": "",
+    "statement": "Ciclista es a ciclovía como:",
+    "options": [
+      "Conductor - acera.",
+      "Conductor - calzada.",
+      "Conductor - berma.",
+      "Peatón - autopista."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Analogía vial: así como el ciclista circula por la ciclovía (y el peatón por la acera), el espacio de la vía destinado al conductor de un vehículo automotor es la calzada.",
+    "tip": "Peatón → acera | Ciclista → ciclovía | Conductor → calzada.",
+    "isTrap": false
+  },
+  {
+    "id": 181,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-15",
+    "statement": "La siguiente señal (P-15), se utiliza para advertir al conductor:",
+    "options": [
+      "La proximidad a una vía de tres carriles.",
+      "La proximidad a un huracán.",
+      "La proximidad a un camino sinuoso.",
+      "La proximidad de una intersección rotatoria (óvalo o rotonda)."
+    ],
+    "correctIndex": 3,
+    "image": "q181.png",
+    "explanation": "La señal preventiva P-15 (tres flechas curvas girando en círculo dentro de un rombo amarillo) advierte la proximidad de una intersección rotatoria (óvalo o rotonda).",
+    "tip": "P-15 = proximidad a óvalo o rotonda.",
+    "isTrap": false
+  },
+  {
+    "id": 182,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-31A",
+    "statement": "La siguiente señal (P-31a) , indica:",
+    "options": [
+      "La proximidad del final de la vía.",
+      "La proximidad de una vía asfaltada.",
+      "La proximidad de una pendiente leve.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "q182.png",
+    "explanation": "La señal preventiva P-31a advierte al conductor la proximidad del final de la vía por donde circula.",
+    "tip": "P-31a = proximidad del final de la vía.",
+    "isTrap": false
+  },
+  {
+    "id": 183,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Es una línea transversal a la calzada, que indica al conductor que debe detener completamente el vehículo, no debiendo sobrepasar el inicio de la indicada línea:",
+    "options": [
+      "Línea de carril.",
+      "Línea de borde de calzada.",
+      "Línea de pare.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "La línea de pare es la marca blanca ancha transversal pintada antes de una intersección con PARE que obliga a detener completamente el vehículo sin sobrepasar su inicio.",
+    "tip": "Detención total transversal = línea de pare.",
+    "isTrap": false
+  },
+  {
+    "id": 184,
+    "topic": "SEMAFOROS",
+    "topicLabel": "Semáforos",
+    "signalCode": "",
+    "statement": "Los semáforos son:",
+    "options": [
+      "Dispositivos de control del tránsito que tienen por finalidad regular y controlar el tránsito vehicular, motorizado y no motorizado, y el peatonal, a través de las indicaciones de las luces respectivas.",
+      "Dispositivos de control del tránsito que tienen por finalidad regular y controlar únicamente el tránsito vehicular motorizado y peatonal, a través de las indicaciones de luces.",
+      "Señales de color rojo, verde y amarillo, que tienen como único fin regular la corriente vehicular.",
+      "Artefactos que emiten luces de colores y cuyo único fin es regular la corriente de vehículos motorizados y peatones."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La definición completa del RNT precisa que los semáforos regulan el tránsito de vehículos motorizados, vehículos NO motorizados (como bicicletas) y también el tránsito peatonal.",
+    "tip": "Elige la definición más completa: motorizados + NO motorizados + peatonal.",
+    "isTrap": false
+  },
+  {
+    "id": 185,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "La conducción requiere un alto nivel de atención, pues existen distracciones que pueden ocasionar accidentes de tránsito, como por ejemplo:",
+    "options": [
+      "Preocupaciones.",
+      "Uso del teléfono celular.",
+      "Manipulación de la radio mientras se conduce.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "Tanto las distracciones cognitivas (preocupaciones) como las visuales/manuales (usar el celular o manipular la radio) desvían la atención y causan siniestros viales.",
+    "tip": "Preocupaciones, celular y radio son todas distracciones peligrosas.",
+    "isTrap": true
+  },
+  {
+    "id": 186,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "¿Influye la somnolencia en la capacidad de conducir?",
+    "options": [
+      "Si, pues el conductor tomará decisiones lentas que lo inducirán a cometer errores.",
+      "Si, ya que el conductor está de mal genio.",
+      "No, siempre que la conducción sea realizada lentamente.",
+      "No, siempre y cuando la conducción sea realizada con un acompañante."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La somnolencia y el cansancio aumentan drásticamente el tiempo de reacción, reducen la concentración y provocan microsueños y decisiones lentas al volante.",
+    "tip": "Somnolencia = reacciones y decisiones lentas que causan accidentes.",
+    "isTrap": false
+  },
+  {
+    "id": 187,
+    "topic": "PRIORIDAD",
+    "topicLabel": "Prioridad de Paso",
+    "signalCode": "",
+    "statement": "¿Cuál es la acción correcta del conductor, según las normas de tránsito, en la situación que plantea el siguiente gráfico?",
+    "options": [
+      "Girar rápidamente a la derecha antes que el peatón cruce la calzada.",
+      "Dar preferencia de paso al peatón para que cruce la calzada.",
+      "Girar lentamente a la derecha antes que el peatón cruce la calzada.",
+      "Tocar el claxon para que el peatón no cruce la calzada"
+    ],
+    "correctIndex": 1,
+    "image": "q187.png",
+    "explanation": "Cuando un vehículo gira a la derecha o izquierda en una intersección, el peatón que cruza la calzada transversal siempre tiene prioridad de paso sobre el vehículo que voltea.",
+    "tip": "Al girar en una esquina, siempre cede primero el paso al peatón que cruza.",
+    "isTrap": false
+  },
+  {
+    "id": 188,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "¿En cuál de las siguientes opciones, los factores mencionados contribuyen a una colisión vehicular?",
+    "options": [
+      "Pavimento seco, somnolencia, frenos desgastados.",
+      "Pavimento húmedo, neumáticos desgastados, cansancio.",
+      "Reductores de velocidad, falta de atención, uso del teléfono celular.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "En la opción b los tres elementos son factores reales de riesgo que aumentan la probabilidad de choque: pista mojada (menor adherencia), llantas lisas y fatiga del conductor.",
+    "tip": "Busca la opción donde LOS TRES factores aumenten el riesgo.",
+    "isTrap": false
+  },
+  {
+    "id": 189,
+    "topic": "DEFINICIONES",
+    "topicLabel": "Definiciones de Vía",
+    "signalCode": "",
+    "statement": "La __________ es la parte de una carretera o camino contigua a la calzada, no habilitada para la circulación de vehículos y destinada eventualmente a la detención de vehículos en emergencia y circulación de peatones.",
+    "options": [
+      "Berma.",
+      "Autopista.",
+      "Acera.",
+      "Demarcación."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La berma es la franja lateral contigua a la calzada en carreteras, prohibida para circular normalmente y reservada solo para detenciones de emergencia y tránsito eventual de peatones.",
+    "tip": "Costado de carretera para emergencias = berma.",
+    "isTrap": false
+  },
+  {
+    "id": 190,
+    "topic": "DEFINICIONES",
+    "topicLabel": "Definiciones de Vía",
+    "signalCode": "",
+    "statement": "Es una parte de la vía destinada a la circulación de vehículos y eventualmente al cruce de peatones y animales.",
+    "options": [
+      "La calzada.",
+      "La acera.",
+      "La berma.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La calzada (o pista) es la parte de la vía destinada a la circulación de vehículos y, eventualmente, al cruce transversal de peatones y animales.",
+    "tip": "Parte de la vía donde circulan los vehículos = calzada.",
+    "isTrap": false
+  },
+  {
+    "id": 191,
+    "topic": "DEFINICIONES",
+    "topicLabel": "Definiciones de Vía",
+    "signalCode": "",
+    "statement": "Es una parte de la vía destinada al uso de peatones",
+    "options": [
+      "La acera.",
+      "La calzada.",
+      "La berma.",
+      "La autopista."
+    ],
+    "correctIndex": 0,
+    "image": "",
+    "explanation": "La acera (comúnmente llamada vereda) es la parte longitudinal elevada de la vía urbana reservada exclusivamente para el tránsito de peatones.",
+    "tip": "Parte de la vía exclusiva para peatones = acera (vereda).",
+    "isTrap": false
+  },
+  {
+    "id": 192,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "",
+    "statement": "Son señales que regulan el tránsito:",
+    "options": [
+      "Las bocinas y las marcas en la calzada o señales horizontales.",
+      "Las bocinas y las señales verticales.",
+      "Las señales verticales, las marcas en la calzada o señales horizontales y las bocinas.",
+      "Las señales verticales y las marcas en la calzada o señales horizontales."
+    ],
+    "correctIndex": 3,
+    "image": "",
+    "explanation": "El tránsito se regula mediante dispositivos oficiales: las señales verticales (postes/carteles) y las señales horizontales (marcas en la calzada); la bocina NO es una señal reguladora.",
+    "tip": "Regulan el tránsito: señales verticales + horizontales (la bocina NO).",
+    "isTrap": false
+  },
+  {
+    "id": 193,
+    "topic": "SEGURIDAD",
+    "topicLabel": "Seguridad Vial",
+    "signalCode": "",
+    "statement": "Los vehículos deben ser conducidos con:",
+    "options": [
+      "Puertas y capot cerrados, permitiéndose la maletera entreabierta para casos especiales.",
+      "Puertas, capot y maletera cerrados.",
+      "Puertas, capot y maletera cerrados, salvo autorización especial.",
+      "Capot y maletera cerrados, permitiéndose dos puertas entreabiertas para casos especiales."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Todo vehículo en movimiento debe circular con todas sus puertas, el capot y la maletera completamente cerrados; llevar la maletera entreabierta constituye infracción.",
+    "tip": "Puertas, capot y maletera siempre cerrados sin excepción.",
+    "isTrap": false
+  },
+  {
+    "id": 194,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "El conductor que en una vía urbana va a girar a la izquierda, a la derecha o en \"U\" debe hacer la señal respectiva con la luz direccional, por lo menos:",
+    "options": [
+      "2 segundos antes de realizar la maniobra.",
+      "1 metro antes de realizar la maniobra.",
+      "20 metros antes de realizar la maniobra.",
+      "3 metros antes de realizar la maniobra."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En vías urbanas (calles y avenidas), debes encender la luz direccional por lo menos 20 metros antes de iniciar un giro a la derecha, a la izquierda o en U.",
+    "tip": "Direccional en ZONA URBANA = mínimo 20 metros antes.",
+    "isTrap": true
+  },
+  {
+    "id": 195,
+    "topic": "CIRCULACION",
+    "topicLabel": "Normas de Circulación",
+    "signalCode": "",
+    "statement": "Si usted está conduciendo por una carretera y va girar a la izquierda, debe realizar la señal respectiva con la luz direccional por lo menos:",
+    "options": [
+      "2 segundos antes de realizar la maniobra.",
+      "2 metros antes de realizar la maniobra.",
+      "30 metros antes de realizar la maniobra.",
+      "1 metro antes de realizar la maniobra."
+    ],
+    "correctIndex": 2,
+    "image": "",
+    "explanation": "En carreteras, debido a la mayor velocidad de circulación, debes activar la luz direccional con mayor anticipación: por lo menos 30 metros antes de girar.",
+    "tip": "Direccional en CARRETERA = mínimo 30 metros antes.",
+    "isTrap": true
+  },
+  {
+    "id": 196,
+    "topic": "DOCUMENTOS",
+    "topicLabel": "Documentos, Licencias y Sanciones",
+    "signalCode": "",
+    "statement": "La licencia particular de la Clase y Categoría A-I, permite conducir motos?",
+    "options": [
+      "Si.",
+      "No",
+      "Únicamente en el ámbito urbano.",
+      "Únicamente en carreteras."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "No: la licencia Clase A Categoría I solo autoriza automóviles y camionetas particulares (M1, M2, N1). Para conducir motocicletas o trimotos se requiere licencia de Clase B (B-IIa/b/c).",
+    "tip": "A-I NO permite manejar motos (motos usan Clase B).",
+    "isTrap": false
+  },
+  {
+    "id": 197,
+    "topic": "SENALES",
+    "topicLabel": "Señales Verticales",
+    "signalCode": "P-49",
+    "statement": "El siguiente gráfico muestra:",
+    "options": [
+      "Señalización de tránsito vertical y horizontal en una zona escolar.",
+      "Únicamente señalización de tránsito vertical en una zona escolar.",
+      "Únicamente señalización de tránsito horizontal en una zona escolar.",
+      "Ninguna de las alternativas es correcta."
+    ],
+    "correctIndex": 0,
+    "image": "q197.png",
+    "explanation": "En la ilustración de zona escolar se observan tanto carteles en postes (señalización vertical) como marcas pintadas sobre el asfalto 'ZONA ESCOLAR' y crucero (señalización horizontal).",
+    "tip": "Carteles en poste = vertical + pintura en pista = horizontal.",
+    "isTrap": false
+  },
+  {
+    "id": 198,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Las __________canalizadoras, tiene por función conformar las islas canalizadoras del tránsito automotor en una _________.",
+    "options": [
+      "Islas canalizadoras - vía.",
+      "Líneas - intersección.",
+      "Vías - intersección.",
+      "Todas las alternativas son correctas."
+    ],
+    "correctIndex": 1,
+    "image": "",
+    "explanation": "Las líneas canalizadoras son marcas en el pavimento que conforman y bordean las islas canalizadoras para encauzar de forma segura los giros y flujos en una intersección.",
+    "tip": "Líneas canalizadoras → en una intersección.",
+    "isTrap": false
+  },
+  {
+    "id": 199,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "Si al conducir en una intersección se encuentra con las siguientes marcas en el pavimento (malla ortogonal de color amarillo), significa:",
+    "options": [
+      "Que no puede detener el vehículo dentro del área de intersección.",
+      "Que se están realizando trabajos de emergencia en el área demarcada.",
+      "Que únicamente puede detener el vehículo dentro del área de intersección.",
+      "Que es una isla de refugio peatonal."
+    ],
+    "correctIndex": 0,
+    "image": "q199.png",
+    "explanation": "La cuadrícula o malla ortogonal amarilla pintada en el centro de un cruce prohíbe ingresar a la intersección si el tráfico adelante está detenido y corres riesgo de quedar bloqueándola.",
+    "tip": "Malla amarilla en cruce = prohibido detenerse dentro de la intersección.",
+    "isTrap": false
+  },
+  {
+    "id": 200,
+    "topic": "MARCAS",
+    "topicLabel": "Marcas en el Pavimento",
+    "signalCode": "",
+    "statement": "De acuerdo al siguiente gráfico, es correcto afirmar que:",
+    "options": [
+      "La zona que permite adelantar inicia con las líneas amarillas continuas.",
+      "Los conductores pueden estacionarse al empezar las líneas continuas.",
+      "La zona de no adelantar inicia con las líneas amarillas continuas.",
+      "El conductor del camión puede estacionarse antes de empezar las líneas continuas"
+    ],
+    "correctIndex": 2,
+    "image": "q200.png",
+    "explanation": "En el gráfico se aprecia la transición de línea segmentada a doble línea amarilla continua antes de una pendiente/curva: justo donde empiezan las líneas amarillas continuas inicia la zona de prohibido adelantar.",
+    "tip": "Donde empieza la línea amarilla continua empieza el 'prohibido adelantar'.",
+    "isTrap": false
+  }
+]

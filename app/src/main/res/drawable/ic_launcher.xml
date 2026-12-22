@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep Titicaca Blue Rounded Badge -->
+    <path
+        android:fillColor="#0D3B66"
+        android:pathData="M24,4h60c11.05,0 20,8.95 20,20v60c0,11.05 -8.95,20 -20,20H24C12.95,104 4,95.05 4,84V24C4,12.95 12.95,4 24,4z" />
+    <!-- Road asphalt -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M34,94L47,42h14l13,52z" />
+    <!-- Road center yellow dashes -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M52.5,47h3v8h-3zM52,61h4v10h-4zM51.5,77h5v12h-5z" />
+    <!-- Red/White Regulatory Sign Shield at top (A-1 Badge) -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M54,14c-11.6,0 -21,9.4 -21,21s9.4,21 21,21 21,-9.4 21,-21 -9.4,-21 -21,-21z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,19c-8.84,0 -16,7.16 -16,16s7.16,16 16,16 16,-7.16 16,-16 -7.16,-16 -16,-16z" />
+    <!-- Steering wheel / Check accent -->
+    <path
+        android:fillColor="#0D3B66"
+        android:pathData="M48.5,38.5l-4.5,-4.5 2.5,-2.5 2,2 8.5,-8.5 2.5,2.5z" />
+</vector>
