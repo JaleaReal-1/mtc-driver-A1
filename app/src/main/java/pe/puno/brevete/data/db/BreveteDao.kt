@@ -41,6 +41,18 @@ interface BreveteDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertChecklist(item: ChecklistStateEntity)
 
+    @Query("SELECT * FROM saved_exam_session WHERE id = 1")
+    fun observeSavedExamSession(): Flow<SavedExamSessionEntity?>
+
+    @Query("SELECT * FROM saved_exam_session WHERE id = 1")
+    suspend fun getSavedExamSession(): SavedExamSessionEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertSavedExamSession(session: SavedExamSessionEntity)
+
+    @Query("DELETE FROM saved_exam_session")
+    suspend fun clearSavedExamSession()
+
     @Query("DELETE FROM question_progress")
     suspend fun clearProgress()
 

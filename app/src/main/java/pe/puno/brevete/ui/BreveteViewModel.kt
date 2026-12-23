@@ -15,9 +15,11 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import pe.puno.brevete.data.BreveteRepository
 import pe.puno.brevete.data.ExamEngine
+import pe.puno.brevete.data.SavedExamSnapshot
 import pe.puno.brevete.data.db.CircuitAttemptEntity
 import pe.puno.brevete.data.db.ExamAttemptEntity
 import pe.puno.brevete.data.db.QuestionProgressEntity
+import pe.puno.brevete.data.db.SavedExamSessionEntity
 import pe.puno.brevete.data.model.DEFAULT_PUNO_STEPS
 import pe.puno.brevete.data.model.DrtcChecklistStep
 import pe.puno.brevete.data.model.Question
@@ -51,7 +53,10 @@ data class ActiveExamState(
     val currentIndex: Int = 0,
     /** questionIndex (0..39) -> displayedOptionIndex (0..3) */
     val answers: Map<Int, Int> = emptyMap(),
+    /** Questions whose answer has been submitted/locked to show green/red feedback */
+    val confirmedIndices: Set<Int> = emptySet(),
     val flaggedIndices: Set<Int> = emptySet(),
+    val soundEnabled: Boolean = true,
     val remainingSec: Int = ExamEngine.EXAM_DURATION_SEC,
     val startedAtMillis: Long = 0L,
     val usedSec: Int = 0,
@@ -117,6 +122,12 @@ class BreveteViewModel(
         )
     )
 
+    val savedExamSession: StateFlow<SavedExamSessionEntity?> = repository.savedExamFlow.stateIn(
+        scope = viewModelScope,
+        started = SharingStarted.WhileSubscribed(5000),
+        initialValue = null
+    )
+
     private val _examState = MutableStateFlow(ActiveExamState())
     val examState: StateFlow<ActiveExamState> = _examState.asStateFlow()
 
@@ -125,24 +136,8 @@ class BreveteViewModel(
 
     private var timerJob: Job? = null
 
-    fun startExam(smartCoverage: Boolean) {
+    private fun startTimerLoop() {
         timerJob?.cancel()
-        val mode = if (smartCoverage) "INTELIGENTE" else "OFICIAL"
-        val qs = ExamEngine.generateExam(
-            allQuestions = repository.allQuestions,
-            progressMap = dashboardState.value.progressMap,
-            smartCoverage = smartCoverage
-        )
-        _examState.value = ActiveExamState(
-            phase = ExamPhase.IN_PROGRESS,
-            mode = mode,
-            questions = qs,
-            currentIndex = 0,
-            answers = emptyMap(),
-            flaggedIndices = emptySet(),
-            remainingSec = ExamEngine.EXAM_DURATION_SEC,
-            startedAtMillis = System.currentTimeMillis()
-        )
         timerJob = viewModelScope.launch {
             while (_examState.value.phase == ExamPhase.IN_PROGRESS && _examState.value.remainingSec > 0) {
                 delay(1000L)
@@ -157,11 +152,126 @@ class BreveteViewModel(
         }
     }
 
+    private fun buildSnapshot(st: ActiveExamState): SavedExamSnapshot = SavedExamSnapshot(
+        mode = st.mode,
+        questions = st.questions,
+        currentIndex = st.currentIndex,
+        answers = st.answers,
+        confirmedIndices = st.confirmedIndices,
+        flaggedIndices = st.flaggedIndices,
+        remainingSec = st.remainingSec,
+        startedAtMillis = st.startedAtMillis,
+        savedAtMillis = System.currentTimeMillis()
+    )
+
+    fun startExam(smartCoverage: Boolean) {
+        timerJob?.cancel()
+        val keepSound = _examState.value.soundEnabled
+        val mode = if (smartCoverage) "INTELIGENTE" else "OFICIAL"
+        val qs = ExamEngine.generateExam(
+            allQuestions = repository.allQuestions,
+            progressMap = dashboardState.value.progressMap,
+            smartCoverage = smartCoverage
+        )
+        _examState.value = ActiveExamState(
+            phase = ExamPhase.IN_PROGRESS,
+            mode = mode,
+            questions = qs,
+            currentIndex = 0,
+            answers = emptyMap(),
+            confirmedIndices = emptySet(),
+            flaggedIndices = emptySet(),
+            soundEnabled = keepSound,
+            remainingSec = ExamEngine.EXAM_DURATION_SEC,
+            startedAtMillis = System.currentTimeMillis()
+        )
+        viewModelScope.launch {
+            repository.saveInProgressExam(buildSnapshot(_examState.value))
+        }
+        startTimerLoop()
+    }
+
+    fun resumeSavedExam() {
+        viewModelScope.launch {
+            val snap = repository.loadSavedExamSnapshot() ?: return@launch
+            val keepSound = _examState.value.soundEnabled
+            _examState.value = ActiveExamState(
+                phase = ExamPhase.IN_PROGRESS,
+                mode = snap.mode,
+                questions = snap.questions,
+                currentIndex = snap.currentIndex,
+                answers = snap.answers,
+                confirmedIndices = snap.confirmedIndices,
+                flaggedIndices = snap.flaggedIndices,
+                soundEnabled = keepSound,
+                remainingSec = snap.remainingSec,
+                startedAtMillis = snap.startedAtMillis
+            )
+            startTimerLoop()
+        }
+    }
+
+    fun saveAndPauseExam() {
+        val snap = _examState.value
+        timerJob?.cancel()
+        if (snap.phase == ExamPhase.IN_PROGRESS && snap.questions.isNotEmpty()) {
+            val toSave = buildSnapshot(snap)
+            viewModelScope.launch {
+                repository.saveInProgressExam(toSave)
+            }
+        }
+        _examState.value = ActiveExamState(
+            phase = ExamPhase.LOBBY,
+            soundEnabled = snap.soundEnabled
+        )
+    }
+
+    fun autoSaveExamIfRunning() {
+        val snap = _examState.value
+        if (snap.phase == ExamPhase.IN_PROGRESS && snap.questions.isNotEmpty()) {
+            val toSave = buildSnapshot(snap)
+            viewModelScope.launch {
+                repository.saveInProgressExam(toSave)
+            }
+        }
+    }
+
+    fun discardSavedExam() {
+        viewModelScope.launch {
+            repository.clearSavedExam()
+        }
+    }
+
     fun selectExamOption(displayedOption: Int) {
         _examState.update { st ->
-            if (st.phase != ExamPhase.IN_PROGRESS) st
+            if (st.phase != ExamPhase.IN_PROGRESS || st.currentIndex in st.confirmedIndices) st
             else st.copy(answers = st.answers + (st.currentIndex to displayedOption))
         }
+    }
+
+    /**
+     * Confirms/submits the currently selected answer, locking it and auto-saving the exam.
+     * Returns true if correct, false if incorrect, or null if no option selected / already confirmed.
+     */
+    fun confirmCurrentExamAnswer(): Boolean? {
+        val st = _examState.value
+        if (st.phase != ExamPhase.IN_PROGRESS) return null
+        val idx = st.currentIndex
+        if (idx in st.confirmedIndices) return null
+        val selected = st.answers[idx] ?: return null
+        val sq = st.questions.getOrNull(idx) ?: return null
+        val isCorrect = selected == sq.displayedCorrectIndex
+
+        val updated = st.copy(confirmedIndices = st.confirmedIndices + idx)
+        _examState.value = updated
+        viewModelScope.launch {
+            repository.saveInProgressExam(buildSnapshot(updated))
+        }
+        return isCorrect
+    }
+
+    fun toggleExamSound() {
+        _examState.update { it.copy(soundEnabled = !it.soundEnabled) }
     }
 
     fun jumpToExamQuestion(index: Int) {
@@ -206,9 +316,15 @@ class BreveteViewModel(
         }
     }
 
-    fun closeExamToLobby() {
+    fun closeExamToLobby(discardSaved: Boolean = false) {
         timerJob?.cancel()
-        _examState.value = ActiveExamState(phase = ExamPhase.LOBBY)
+        val keepSound = _examState.value.soundEnabled
+        _examState.value = ActiveExamState(phase = ExamPhase.LOBBY, soundEnabled = keepSound)
+        if (discardSaved) {
+            viewModelScope.launch {
+                repository.clearSavedExam()
+            }
+        }
     }
 
     // --- Study & Flashcards ---

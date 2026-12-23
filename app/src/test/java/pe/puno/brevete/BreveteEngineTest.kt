@@ -106,4 +106,42 @@ class BreveteEngineTest {
         assertEquals(105, st.totalFaultPoints)
         assertFalse("60+ fault points must fail the Patallani circuit", st.passed)
     }
+
+    @Test
+    fun savedExamCodecPreservesQuestionsAnswersConfirmedAndTimer() {
+        val questions = loadAssetsQuestions()
+        val byId = questions.associateBy { it.id }
+        val exam = ExamEngine.generateExam(questions, emptyMap(), smartCoverage = false, random = Random(7))
+
+        val q0Correct = exam[0].displayedCorrectIndex
+        val q1Wrong = (exam[1].displayedCorrectIndex + 1) % 4
+        val snapshot = pe.puno.brevete.data.SavedExamSnapshot(
+            mode = "OFICIAL",
+            questions = exam,
+            currentIndex = 5,
+            answers = mapOf(0 to q0Correct, 1 to q1Wrong, 2 to 0),
+            confirmedIndices = setOf(0, 1),
+            flaggedIndices = setOf(3, 5),
+            remainingSec = 1425,
+            startedAtMillis = 1000L,
+            savedAtMillis = 2000L
+        )
+
+        val encoded = pe.puno.brevete.data.ExamSessionCodec.encode(snapshot)
+        assertEquals(3, encoded.answeredCount)
+        assertEquals(2, encoded.confirmedCount)
+        assertEquals(1, encoded.correctSoFar)
+        assertEquals(1425, encoded.remainingSec)
+
+        val decoded = pe.puno.brevete.data.ExamSessionCodec.decode(encoded, byId)!!
+        assertEquals("OFICIAL", decoded.mode)
+        assertEquals(40, decoded.questions.size)
+        assertEquals(exam.map { it.question.id }, decoded.questions.map { it.question.id })
+        assertEquals(exam[0].optionOrder, decoded.questions[0].optionOrder)
+        assertEquals(5, decoded.currentIndex)
+        assertEquals(snapshot.answers, decoded.answers)
+        assertEquals(setOf(0, 1), decoded.confirmedIndices)
+        assertEquals(setOf(3, 5), decoded.flaggedIndices)
+        assertEquals(1425, decoded.remainingSec)
+    }
 }

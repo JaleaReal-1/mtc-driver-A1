@@ -60,6 +60,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 private fun BreveteRootApp(vm: BreveteViewModel) {
     val dash by vm.dashboardState.collectAsState()
+    val savedExam by vm.savedExamSession.collectAsState()
     val exam by vm.examState.collectAsState()
     val study by vm.studyState.collectAsState()
 
@@ -120,16 +121,24 @@ private fun BreveteRootApp(vm: BreveteViewModel) {
                 )
                 1 -> SimulacroScreen(
                     examState = exam,
+                    savedExam = savedExam,
                     examHistory = dash.exams,
                     progressMap = dash.progressMap,
                     onStartOfficial = { vm.startExam(smartCoverage = false) },
                     onStartSmart = { vm.startExam(smartCoverage = true) },
+                    onResumeSaved = vm::resumeSavedExam,
+                    onDiscardSaved = vm::discardSavedExam,
                     onSelectOption = vm::selectExamOption,
+                    onConfirmAnswer = vm::confirmCurrentExamAnswer,
+                    onToggleSound = vm::toggleExamSound,
                     onJumpQuestion = vm::jumpToExamQuestion,
                     onToggleFlag = vm::toggleExamFlag,
                     onToggleFavorite = vm::toggleFavorite,
+                    onSaveAndPause = vm::saveAndPauseExam,
+                    onAutoSave = vm::autoSaveExamIfRunning,
                     onFinishExam = vm::finishExam,
-                    onExitToLobby = vm::closeExamToLobby
+                    onDiscardActiveExam = { vm.closeExamToLobby(discardSaved = true) },
+                    onExitResultsToLobby = { vm.closeExamToLobby(discardSaved = false) }
                 )
                 2 -> StudyScreen(
                     studyState = study,

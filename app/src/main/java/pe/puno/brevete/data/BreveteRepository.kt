@@ -11,6 +11,7 @@ import pe.puno.brevete.data.db.CircuitAttemptEntity
 import pe.puno.brevete.data.db.ExamAnswerEntity
 import pe.puno.brevete.data.db.ExamAttemptEntity
 import pe.puno.brevete.data.db.QuestionProgressEntity
+import pe.puno.brevete.data.db.SavedExamSessionEntity
 import pe.puno.brevete.data.model.DEFAULT_PUNO_STEPS
 import pe.puno.brevete.data.model.DrtcChecklistStep
 import pe.puno.brevete.data.model.MasteryState
@@ -188,6 +189,110 @@ object ExamEngine {
     }
 }
 
+data class SavedExamSnapshot(
+    val mode: String,
+    val questions: List<ShuffledQuestion>,
+    val currentIndex: Int,
+    val answers: Map<Int, Int>,
+    val confirmedIndices: Set<Int>,
+    val flaggedIndices: Set<Int>,
+    val remainingSec: Int,
+    val startedAtMillis: Long,
+    val savedAtMillis: Long
+)
+
+object ExamSessionCodec {
+    fun encode(snapshot: SavedExamSnapshot): SavedExamSessionEntity {
+        val qArr = JSONArray()
+        for (sq in snapshot.questions) {
+            val obj = JSONObject()
+            obj.put("q", sq.question.id)
+            val orderArr = JSONArray()
+            for (o in sq.optionOrder) orderArr.put(o)
+            obj.put("o", orderArr)
+            qArr.put(obj)
+        }
+
+        val ansObj = JSONObject()
+        for ((k, v) in snapshot.answers) {
+            ansObj.put(k.toString(), v)
+        }
+
+        val confArr = JSONArray()
+        for (idx in snapshot.confirmedIndices.sorted()) confArr.put(idx)
+
+        val flagArr = JSONArray()
+        for (idx in snapshot.flaggedIndices.sorted()) flagArr.put(idx)
+
+        var correctSoFar = 0
+        for (idx in snapshot.confirmedIndices) {
+            val sq = snapshot.questions.getOrNull(idx) ?: continue
+            val sel = snapshot.answers[idx] ?: -1
+            if (sel == sq.displayedCorrectIndex) correctSoFar++
+        }
+
+        return SavedExamSessionEntity(
+            id = 1,
+            mode = snapshot.mode,
+            currentIndex = snapshot.currentIndex.coerceIn(0, (snapshot.questions.size - 1).coerceAtLeast(0)),
+            remainingSec = snapshot.remainingSec.coerceAtLeast(1),
+            startedAtMillis = snapshot.startedAtMillis,
+            savedAtMillis = snapshot.savedAtMillis,
+            answeredCount = snapshot.answers.size,
+            confirmedCount = snapshot.confirmedIndices.size,
+            correctSoFar = correctSoFar,
+            questionsJson = qArr.toString(),
+            answersJson = ansObj.toString(),
+            confirmedJson = confArr.toString(),
+            flaggedJson = flagArr.toString()
+        )
+    }
+
+    fun decode(entity: SavedExamSessionEntity, questionById: Map<Int, Question>): SavedExamSnapshot? {
+        return runCatching {
+            val qArr = JSONArray(entity.questionsJson)
+            val questions = ArrayList<ShuffledQuestion>(qArr.length())
+            for (i in 0 until qArr.length()) {
+                val obj = qArr.getJSONObject(i)
+                val qId = obj.getInt("q")
+                val q = questionById[qId] ?: return null
+                val oArr = obj.getJSONArray("o")
+                val order = List(oArr.length()) { idx -> oArr.getInt(idx) }
+                questions.add(ShuffledQuestion(question = q, optionOrder = order))
+            }
+            if (questions.isEmpty()) return null
+
+            val ansObj = JSONObject(entity.answersJson)
+            val answers = mutableMapOf<Int, Int>()
+            val keys = ansObj.keys()
+            while (keys.hasNext()) {
+                val k = keys.next()
+                answers[k.toInt()] = ansObj.getInt(k)
+            }
+
+            val confArr = JSONArray(entity.confirmedJson)
+            val confirmed = mutableSetOf<Int>()
+            for (i in 0 until confArr.length()) confirmed.add(confArr.getInt(i))
+
+            val flagArr = JSONArray(entity.flaggedJson)
+            val flagged = mutableSetOf<Int>()
+            for (i in 0 until flagArr.length()) flagged.add(flagArr.getInt(i))
+
+            SavedExamSnapshot(
+                mode = entity.mode,
+                questions = questions,
+                currentIndex = entity.currentIndex.coerceIn(0, questions.lastIndex),
+                answers = answers,
+                confirmedIndices = confirmed,
+                flaggedIndices = flagged,
+                remainingSec = entity.remainingSec.coerceAtLeast(1),
+                startedAtMillis = entity.startedAtMillis,
+                savedAtMillis = entity.savedAtMillis
+            )
+        }.getOrNull()
+    }
+}
+
 class BreveteRepository(
     context: Context,
     private val dao: BreveteDao
@@ -211,6 +316,8 @@ class BreveteRepository(
         }
 
     val examsFlow: Flow<List<ExamAttemptEntity>> = dao.observeExamAttempts()
+
+    val savedExamFlow: Flow<SavedExamSessionEntity?> = dao.observeSavedExamSession()
 
     val circuitsFlow: Flow<List<CircuitAttemptEntity>> = dao.observeCircuitAttempts()
 
@@ -344,7 +451,21 @@ class BreveteRepository(
             )
         )
         dao.insertExamAnswers(answerEntities.map { it.copy(attemptId = attemptId) })
+        dao.clearSavedExamSession()
         return attemptId
+    }
+
+    suspend fun saveInProgressExam(snapshot: SavedExamSnapshot) {
+        dao.upsertSavedExamSession(ExamSessionCodec.encode(snapshot))
+    }
+
+    suspend fun loadSavedExamSnapshot(): SavedExamSnapshot? {
+        val entity = dao.getSavedExamSession() ?: return null
+        return ExamSessionCodec.decode(entity, questionById)
+    }
+
+    suspend fun clearSavedExam() {
+        dao.clearSavedExamSession()
     }
 
     suspend fun loadExamAnswers(attemptId: Long): List<ExamAnswerEntity> =
@@ -376,6 +497,7 @@ class BreveteRepository(
     }
 
     suspend fun resetAllStats() {
+        dao.clearSavedExamSession()
         dao.clearExamAnswers()
         dao.clearExams()
         dao.clearProgress()

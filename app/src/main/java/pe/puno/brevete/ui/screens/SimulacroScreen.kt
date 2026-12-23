@@ -23,15 +23,22 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.automirrored.filled.VolumeOff
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
+import androidx.compose.material.icons.filled.Cancel
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Flag
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.OutlinedFlag
+import androidx.compose.material.icons.filled.PauseCircle
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Psychology
+import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -50,6 +57,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -60,12 +68,17 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import pe.puno.brevete.data.ExamEngine
 import pe.puno.brevete.data.db.ExamAttemptEntity
 import pe.puno.brevete.data.db.QuestionProgressEntity
+import pe.puno.brevete.data.db.SavedExamSessionEntity
 import pe.puno.brevete.ui.ActiveExamState
 import pe.puno.brevete.ui.ExamPhase
 import pe.puno.brevete.ui.components.AssetSignalImage
+import pe.puno.brevete.ui.components.ExamSoundPlayer
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -73,49 +86,69 @@ import java.util.Locale
 @Composable
 fun SimulacroScreen(
     examState: ActiveExamState,
+    savedExam: SavedExamSessionEntity?,
     examHistory: List<ExamAttemptEntity>,
     progressMap: Map<Int, QuestionProgressEntity>,
     onStartOfficial: () -> Unit,
     onStartSmart: () -> Unit,
+    onResumeSaved: () -> Unit,
+    onDiscardSaved: () -> Unit,
     onSelectOption: (Int) -> Unit,
+    onConfirmAnswer: () -> Boolean?,
+    onToggleSound: () -> Unit,
     onJumpQuestion: (Int) -> Unit,
     onToggleFlag: () -> Unit,
     onToggleFavorite: (Int) -> Unit,
+    onSaveAndPause: () -> Unit,
+    onAutoSave: () -> Unit,
     onFinishExam: () -> Unit,
-    onExitToLobby: () -> Unit
+    onDiscardActiveExam: () -> Unit,
+    onExitResultsToLobby: () -> Unit
 ) {
     when (examState.phase) {
         ExamPhase.LOBBY -> ExamLobbyView(
+            savedExam = savedExam,
             examHistory = examHistory,
             seenCount = progressMap.values.count { it.timesSeen > 0 },
             onStartOfficial = onStartOfficial,
-            onStartSmart = onStartSmart
+            onStartSmart = onStartSmart,
+            onResumeSaved = onResumeSaved,
+            onDiscardSaved = onDiscardSaved
         )
         ExamPhase.IN_PROGRESS -> ExamInProgressView(
             state = examState,
             progressMap = progressMap,
             onSelectOption = onSelectOption,
+            onConfirmAnswer = onConfirmAnswer,
+            onToggleSound = onToggleSound,
             onJumpQuestion = onJumpQuestion,
             onToggleFlag = onToggleFlag,
             onToggleFavorite = onToggleFavorite,
+            onSaveAndPause = onSaveAndPause,
+            onAutoSave = onAutoSave,
             onFinishExam = onFinishExam,
-            onCancelExam = onExitToLobby
+            onDiscardExam = onDiscardActiveExam
         )
         ExamPhase.RESULTS -> ExamResultsView(
             state = examState,
             onRetryOfficial = onStartOfficial,
-            onBackToLobby = onExitToLobby
+            onBackToLobby = onExitResultsToLobby
         )
     }
 }
 
 @Composable
 private fun ExamLobbyView(
+    savedExam: SavedExamSessionEntity?,
     examHistory: List<ExamAttemptEntity>,
     seenCount: Int,
     onStartOfficial: () -> Unit,
-    onStartSmart: () -> Unit
+    onStartSmart: () -> Unit,
+    onResumeSaved: () -> Unit,
+    onDiscardSaved: () -> Unit
 ) {
+    val fmt = remember { SimpleDateFormat("dd MMM HH:mm", Locale.getDefault()) }
+
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -123,6 +156,110 @@ private fun ExamLobbyView(
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
+        // Resume saved exam banner if present
+        if (savedExam != null) {
+            Card(
+                shape = RoundedCornerShape(18.dp),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFFECFDF5)),
+                border = BorderStroke(2.dp, Color(0xFF059669))
+            ) {
+                Column(
+                    modifier = Modifier.padding(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                Icons.Default.PauseCircle,
+                                contentDescription = null,
+                                tint = Color(0xFF059669)
+                            )
+                            Spacer(Modifier.width(8.dp))
+                            Text(
+                                text = "Examen guardado en pausa",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = Color(0xFF065F46)
+                            )
+                        }
+                        Surface(
+                            color = Color(0xFF059669).copy(alpha = 0.14f),
+                            shape = RoundedCornerShape(8.dp)
+                        ) {
+                            Text(
+                                text = savedExam.mode,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
+                                color = Color(0xFF065F46),
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
+                    }
+
+                    Text(
+                        text = "Guardado el ${fmt.format(Date(savedExam.savedAtMillis))} • Pregunta ${savedExam.currentIndex + 1}/40 • Tiempo restante: ${formatTime(savedExam.remainingSec)}",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color(0xFF047857)
+                    )
+
+                    LinearProgressIndicator(
+                        progress = { savedExam.confirmedCount / 40f },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(7.dp)
+                            .clip(RoundedCornerShape(4.dp)),
+                        color = Color(0xFF059669)
+                    )
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Text(
+                            text = "Confirmadas: ${savedExam.confirmedCount}/40",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            color = Color(0xFF065F46)
+                        )
+                        Text(
+                            text = "Aciertos hasta ahora: ${savedExam.correctSoFar}",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.Bold,
+                            color = Color(0xFF059669)
+                        )
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        Button(
+                            onClick = onResumeSaved,
+                            modifier = Modifier.weight(1.4f),
+                            colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF059669)),
+                            shape = RoundedCornerShape(12.dp)
+                        ) {
+                            Icon(Icons.Default.PlayArrow, contentDescription = null)
+                            Spacer(Modifier.width(6.dp))
+                            Text("Continuar examen", fontWeight = FontWeight.Bold)
+                        }
+                        OutlinedButton(
+                            onClick = onDiscardSaved,
+                            modifier = Modifier.weight(0.9f),
+                            border = BorderStroke(1.dp, Color(0xFFDC2626)),
+                            shape = RoundedCornerShape(12.dp)
+                        ) {
+                            Text("Descartar", color = Color(0xFFDC2626), fontWeight = FontWeight.SemiBold)
+                        }
+                    }
+                }
+            }
+        }
+
         Card(
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primary),
             shape = RoundedCornerShape(20.dp)
@@ -144,7 +281,7 @@ private fun ExamLobbyView(
                     fontWeight = FontWeight.Bold
                 )
                 Text(
-                    text = "Réplica exacta del examen real: 40 preguntas sorteadas del balotario oficial de 200 preguntas, 40 minutos de tiempo máximo y mínimo 35 respuestas correctas para aprobar.",
+                    text = "40 preguntas sorteadas del balotario oficial de 200, 40 minutos de reloj y mínimo 35 aciertos. Al confirmar cada respuesta verás en verde la opción correcta con sonido y puedes pausar y guardar tu avance en cualquier momento.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Color.White.copy(alpha = 0.9f)
                 )
@@ -229,7 +366,6 @@ private fun ExamLobbyView(
                 )
             }
         } else {
-            val fmt = remember { SimpleDateFormat("dd MMM HH:mm", Locale.getDefault()) }
             examHistory.take(10).forEach { item ->
                 Card(
                     shape = RoundedCornerShape(14.dp),
@@ -310,25 +446,55 @@ private fun ExamInProgressView(
     state: ActiveExamState,
     progressMap: Map<Int, QuestionProgressEntity>,
     onSelectOption: (Int) -> Unit,
+    onConfirmAnswer: () -> Boolean?,
+    onToggleSound: () -> Unit,
     onJumpQuestion: (Int) -> Unit,
     onToggleFlag: () -> Unit,
     onToggleFavorite: (Int) -> Unit,
+    onSaveAndPause: () -> Unit,
+    onAutoSave: () -> Unit,
     onFinishExam: () -> Unit,
-    onCancelExam: () -> Unit
+    onDiscardExam: () -> Unit
 ) {
     val sq = state.questions.getOrNull(state.currentIndex) ?: return
     val selected = state.answers[state.currentIndex]
+    val isConfirmed = state.currentIndex in state.confirmedIndices
     val isFlagged = state.currentIndex in state.flaggedIndices
     val isFav = progressMap[sq.question.id]?.isFavorite == true
 
     var showGridSheet by remember { mutableStateOf(false) }
     var showSubmitConfirm by remember { mutableStateOf(false) }
-    var showAbortConfirm by remember { mutableStateOf(false) }
+    var showExitOptions by remember { mutableStateOf(false) }
+
+    // Sound player for immediate audio feedback on answer confirmation
+    val soundPlayer = remember { ExamSoundPlayer() }
+    DisposableEffect(Unit) {
+        onDispose { soundPlayer.release() }
+    }
+
+    // Auto-save exam whenever the app goes to background (e.g., incoming call or interruption)
+    val lifecycleOwner = LocalLifecycleOwner.current
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_STOP) {
+                onAutoSave()
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
 
     val timerColor = when {
         state.remainingSec <= 300 -> Color(0xFFDC2626)
         state.remainingSec <= 600 -> Color(0xFFD97706)
         else -> MaterialTheme.colorScheme.primary
+    }
+
+    val confirmedCorrectCount = remember(state.confirmedIndices, state.answers, state.questions) {
+        state.confirmedIndices.count { idx ->
+            val qItem = state.questions.getOrNull(idx)
+            qItem != null && state.answers[idx] == qItem.displayedCorrectIndex
+        }
     }
 
     Column(modifier = Modifier.fillMaxSize()) {
@@ -337,39 +503,58 @@ private fun ExamInProgressView(
             tonalElevation = 2.dp,
             color = MaterialTheme.colorScheme.surface
         ) {
-            Column(modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
+            Column(modifier = Modifier.padding(horizontal = 8.dp, vertical = 8.dp)) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
-                    IconButton(onClick = { showAbortConfirm = true }) {
-                        Icon(Icons.Default.Close, contentDescription = "Salir")
-                    }
-                    Surface(
-                        color = timerColor.copy(alpha = 0.12f),
-                        shape = RoundedCornerShape(10.dp)
-                    ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = { showExitOptions = true }) {
+                            Icon(Icons.Default.Close, contentDescription = "Opciones de salida")
+                        }
+                        Surface(
+                            color = timerColor.copy(alpha = 0.12f),
+                            shape = RoundedCornerShape(10.dp)
                         ) {
-                            Icon(
-                                Icons.Default.Timer,
-                                contentDescription = null,
-                                tint = timerColor,
-                                modifier = Modifier.size(18.dp)
-                            )
-                            Spacer(Modifier.width(6.dp))
-                            Text(
-                                text = formatTime(state.remainingSec),
-                                color = timerColor,
-                                fontWeight = FontWeight.ExtraBold,
-                                style = MaterialTheme.typography.titleMedium
-                            )
+                            Row(
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Icon(
+                                    Icons.Default.Timer,
+                                    contentDescription = null,
+                                    tint = timerColor,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Spacer(Modifier.width(4.dp))
+                                Text(
+                                    text = formatTime(state.remainingSec),
+                                    color = timerColor,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    style = MaterialTheme.typography.titleSmall
+                                )
+                            }
                         }
                     }
+
                     Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = onSaveAndPause) {
+                            Icon(
+                                Icons.Default.Save,
+                                contentDescription = "Guardar y pausar examen",
+                                tint = Color(0xFF059669)
+                            )
+                        }
+                        IconButton(onClick = onToggleSound) {
+                            Icon(
+                                imageVector = if (state.soundEnabled) Icons.AutoMirrored.Filled.VolumeUp
+                                else Icons.AutoMirrored.Filled.VolumeOff,
+                                contentDescription = "Sonido de respuesta",
+                                tint = if (state.soundEnabled) MaterialTheme.colorScheme.primary
+                                else MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
                         IconButton(onClick = onToggleFlag) {
                             Icon(
                                 imageVector = if (isFlagged) Icons.Default.Flag else Icons.Default.OutlinedFlag,
@@ -391,18 +576,21 @@ private fun ExamInProgressView(
                 }
 
                 Row(
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 6.dp),
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Text(
-                        text = "Pregunta ${state.currentIndex + 1} de ${state.questions.size} (Oficial #${sq.question.id})",
+                        text = "Preg. ${state.currentIndex + 1}/${state.questions.size} (#${sq.question.id})",
                         style = MaterialTheme.typography.labelMedium,
                         fontWeight = FontWeight.SemiBold
                     )
                     Text(
-                        text = "Respondidas: ${state.answers.size}/40",
+                        text = "Enviadas: ${state.confirmedIndices.size}/40 • Aciertos: $confirmedCorrectCount",
                         style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                        color = Color(0xFF059669),
+                        fontWeight = FontWeight.SemiBold
                     )
                 }
                 Spacer(Modifier.height(4.dp))
@@ -410,13 +598,14 @@ private fun ExamInProgressView(
                     progress = { (state.currentIndex + 1f) / state.questions.size.coerceAtLeast(1) },
                     modifier = Modifier
                         .fillMaxWidth()
+                        .padding(horizontal = 6.dp)
                         .height(6.dp)
                         .clip(RoundedCornerShape(3.dp))
                 )
             }
         }
 
-        // Body
+        // Question & Options Body
         Column(
             modifier = Modifier
                 .weight(1f)
@@ -452,19 +641,41 @@ private fun ExamInProgressView(
 
             sq.displayedOptions.forEachIndexed { idx, optText ->
                 val isSelected = selected == idx
+                val isCorrectOption = idx == sq.displayedCorrectIndex
                 val letter = ('A' + idx).toString()
+
+                val containerColor = when {
+                    isConfirmed && isCorrectOption -> Color(0xFFD1FAE5)
+                    isConfirmed && isSelected && !isCorrectOption -> Color(0xFFFEE2E2)
+                    isSelected -> MaterialTheme.colorScheme.primaryContainer
+                    else -> MaterialTheme.colorScheme.surface
+                }
+                val borderColor = when {
+                    isConfirmed && isCorrectOption -> Color(0xFF059669)
+                    isConfirmed && isSelected && !isCorrectOption -> Color(0xFFDC2626)
+                    isSelected -> MaterialTheme.colorScheme.primary
+                    else -> MaterialTheme.colorScheme.surfaceVariant
+                }
+                val badgeBg = when {
+                    isConfirmed && isCorrectOption -> Color(0xFF059669)
+                    isConfirmed && isSelected && !isCorrectOption -> Color(0xFFDC2626)
+                    isSelected -> MaterialTheme.colorScheme.primary
+                    else -> MaterialTheme.colorScheme.surfaceVariant
+                }
+                val textColor = when {
+                    isConfirmed && (isCorrectOption || isSelected) -> Color(0xFF0F172A)
+                    else -> MaterialTheme.colorScheme.onSurface
+                }
+
                 Card(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clickable { onSelectOption(idx) },
+                        .clickable(enabled = !isConfirmed) { onSelectOption(idx) },
                     shape = RoundedCornerShape(14.dp),
-                    colors = CardDefaults.cardColors(
-                        containerColor = if (isSelected) MaterialTheme.colorScheme.primaryContainer
-                        else MaterialTheme.colorScheme.surface
-                    ),
+                    colors = CardDefaults.cardColors(containerColor = containerColor),
                     border = BorderStroke(
-                        width = if (isSelected) 2.dp else 1.dp,
-                        color = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceVariant
+                        width = if (isSelected || (isConfirmed && isCorrectOption)) 2.dp else 1.dp,
+                        color = borderColor
                     )
                 ) {
                     Row(
@@ -474,24 +685,98 @@ private fun ExamInProgressView(
                         Box(
                             modifier = Modifier
                                 .size(30.dp)
-                                .background(
-                                    if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceVariant,
-                                    CircleShape
-                                ),
+                                .background(badgeBg, CircleShape),
                             contentAlignment = Alignment.Center
                         ) {
-                            Text(
-                                text = letter,
-                                color = if (isSelected) Color.White else MaterialTheme.colorScheme.onSurface,
-                                fontWeight = FontWeight.Bold
-                            )
+                            when {
+                                isConfirmed && isCorrectOption -> Icon(
+                                    Icons.Default.Check,
+                                    contentDescription = "Correcta",
+                                    tint = Color.White,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                isConfirmed && isSelected && !isCorrectOption -> Icon(
+                                    Icons.Default.Close,
+                                    contentDescription = "Incorrecta",
+                                    tint = Color.White,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                else -> Text(
+                                    text = letter,
+                                    color = if (isSelected) Color.White else MaterialTheme.colorScheme.onSurface,
+                                    fontWeight = FontWeight.Bold
+                                )
+                            }
                         }
                         Spacer(Modifier.width(12.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = optText,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = textColor,
+                                fontWeight = if (isConfirmed && isCorrectOption) FontWeight.Bold else FontWeight.Normal
+                            )
+                            if (isConfirmed && isCorrectOption) {
+                                Spacer(Modifier.height(2.dp))
+                                Text(
+                                    text = "✓ Respuesta correcta oficial",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = Color(0xFF059669),
+                                    fontWeight = FontWeight.ExtraBold
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Immediate Feedback Explanation Card once confirmed
+            if (isConfirmed) {
+                val answeredRight = selected == sq.displayedCorrectIndex
+                val correctLetter = ('A' + sq.displayedCorrectIndex).toString()
+                Card(
+                    colors = CardDefaults.cardColors(
+                        containerColor = if (answeredRight) Color(0xFFECFDF5) else Color(0xFFFEF2F2)
+                    ),
+                    border = BorderStroke(
+                        1.dp,
+                        if (answeredRight) Color(0xFF059669) else Color(0xFFDC2626)
+                    ),
+                    shape = RoundedCornerShape(14.dp)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(14.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                imageVector = if (answeredRight) Icons.Default.CheckCircle else Icons.Default.Cancel,
+                                contentDescription = null,
+                                tint = if (answeredRight) Color(0xFF059669) else Color(0xFFDC2626),
+                                modifier = Modifier.size(20.dp)
+                            )
+                            Spacer(Modifier.width(6.dp))
+                            Text(
+                                text = if (answeredRight) "¡Correcto!"
+                                else "Incorrecto — La respuesta correcta es la letra $correctLetter",
+                                style = MaterialTheme.typography.titleSmall,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = if (answeredRight) Color(0xFF065F46) else Color(0xFF991B1B)
+                            )
+                        }
                         Text(
-                            text = optText,
-                            style = MaterialTheme.typography.bodyMedium,
-                            modifier = Modifier.weight(1f)
+                            text = sq.question.explanation,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = Color(0xFF1E293B)
                         )
+                        if (sq.question.tip.isNotBlank()) {
+                            Text(
+                                text = "💡 Tip: ${sq.question.tip}",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                        }
                     }
                 }
             }
@@ -508,31 +793,47 @@ private fun ExamInProgressView(
                 OutlinedButton(
                     onClick = { onJumpQuestion(state.currentIndex - 1) },
                     enabled = state.currentIndex > 0,
-                    modifier = Modifier.weight(1f)
+                    modifier = Modifier.weight(0.85f)
                 ) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null)
                     Spacer(Modifier.width(4.dp))
                     Text("Anterior")
                 }
 
-                if (state.currentIndex < state.questions.lastIndex) {
+                if (!isConfirmed) {
+                    Button(
+                        onClick = {
+                            val result = onConfirmAnswer()
+                            if (result != null && state.soundEnabled) {
+                                if (result) soundPlayer.playCorrect() else soundPlayer.playIncorrect()
+                            }
+                        },
+                        enabled = selected != null,
+                        modifier = Modifier.weight(1.35f),
+                        colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
+                    ) {
+                        Icon(Icons.AutoMirrored.Filled.Send, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text("Enviar respuesta", fontWeight = FontWeight.Bold)
+                    }
+                } else if (state.currentIndex < state.questions.lastIndex) {
                     Button(
                         onClick = { onJumpQuestion(state.currentIndex + 1) },
-                        modifier = Modifier.weight(1f)
+                        modifier = Modifier.weight(1.35f)
                     ) {
-                        Text("Siguiente")
+                        Text("Siguiente", fontWeight = FontWeight.Bold)
                         Spacer(Modifier.width(4.dp))
                         Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
                     }
                 } else {
                     Button(
                         onClick = { showSubmitConfirm = true },
-                        modifier = Modifier.weight(1f),
+                        modifier = Modifier.weight(1.35f),
                         colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF059669))
                     ) {
                         Icon(Icons.Default.CheckCircle, contentDescription = null)
                         Spacer(Modifier.width(4.dp))
-                        Text("Entregar", fontWeight = FontWeight.Bold)
+                        Text("Finalizar examen", fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -565,15 +866,20 @@ private fun ExamInProgressView(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     state.questions.indices.forEach { i ->
+                        val qItem = state.questions[i]
+                        val confirmed = i in state.confirmedIndices
                         val answered = state.answers.containsKey(i)
+                        val isRight = confirmed && state.answers[i] == qItem.displayedCorrectIndex
                         val flagged = i in state.flaggedIndices
                         val bg = when {
                             i == state.currentIndex -> MaterialTheme.colorScheme.primary
+                            confirmed && isRight -> Color(0xFF059669)
+                            confirmed && !isRight -> Color(0xFFDC2626)
                             flagged -> Color(0xFFF59E0B)
-                            answered -> Color(0xFF10B981)
+                            answered -> Color(0xFF3B82F6)
                             else -> MaterialTheme.colorScheme.surfaceVariant
                         }
-                        val fg = if (i == state.currentIndex || answered || flagged) Color.White
+                        val fg = if (i == state.currentIndex || confirmed || answered || flagged) Color.White
                         else MaterialTheme.colorScheme.onSurface
                         Box(
                             modifier = Modifier
@@ -620,19 +926,36 @@ private fun ExamInProgressView(
         )
     }
 
-    if (showAbortConfirm) {
+    if (showExitOptions) {
         AlertDialog(
-            onDismissRequest = { showAbortConfirm = false },
-            title = { Text("¿Salir del simulacro?") },
-            text = { Text("Si sales ahora, este intento en curso no se guardará en tu historial.") },
+            onDismissRequest = { showExitOptions = false },
+            title = { Text("¿Pausar o salir del examen?") },
+            text = {
+                Text("Puedes guardar tu avance y el reloj actual (${formatTime(state.remainingSec)}) para retomarlo más tarde exactamente donde te quedaste.")
+            },
             confirmButton = {
-                TextButton(onClick = {
-                    showAbortConfirm = false
-                    onCancelExam()
-                }) { Text("Salir", color = MaterialTheme.colorScheme.error) }
+                Button(
+                    onClick = {
+                        showExitOptions = false
+                        onSaveAndPause()
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF059669))
+                ) {
+                    Text("Guardar y pausar", fontWeight = FontWeight.Bold)
+                }
             },
             dismissButton = {
-                TextButton(onClick = { showAbortConfirm = false }) { Text("Continuar examen") }
+                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    TextButton(onClick = {
+                        showExitOptions = false
+                        onDiscardExam()
+                    }) {
+                        Text("Descartar", color = MaterialTheme.colorScheme.error)
+                    }
+                    TextButton(onClick = { showExitOptions = false }) {
+                        Text("Seguir")
+                    }
+                }
             }
         )
     }

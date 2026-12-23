@@ -67,3 +67,25 @@ data class ChecklistStateEntity(
     @PrimaryKey val stepId: Int,
     val completed: Boolean
 )
+
+@Entity(tableName = "saved_exam_session")
+data class SavedExamSessionEntity(
+    @PrimaryKey val id: Int = 1,
+    val mode: String,
+    val currentIndex: Int,
+    val remainingSec: Int,
+    val startedAtMillis: Long,
+    val savedAtMillis: Long,
+    val answeredCount: Int,
+    val confirmedCount: Int,
+    val correctSoFar: Int,
+    /** JSON array of {"q": id, "o": [0,1,2,3]} */
+    val questionsJson: String,
+    /** JSON object {"0": 2, ...} */
+    val answersJson: String,
+    /** JSON array [0, 1, ...] */
+    val confirmedJson: String,
+    /** JSON array [3, 8, ...] */
+    val flaggedJson: String
+)
+
